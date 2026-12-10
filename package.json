@@ -23,6 +23,7 @@
         "build": "node scripts/build.js",
         "typecheck": "tsc -p tsconfig.json",
         "pot": "node scripts/gen-pot.js",
+        "review:translations": "node scripts/review-translations.js",
         "pretest": "npm run build",
         "test": "node --import tsx --test $(find test -name \"*.test.ts\")",
         "pretest:coverage": "npm run build",

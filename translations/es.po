@@ -329,7 +329,8 @@ msgid ""
 "and another key was already renamed to {{:#to}}"
 msgstr ""
 "En {{#label}}, no se puede cambiar el nombre de {{:#from}} a {{:#to}} "
-"porque ese nombre ya se ha asignado a otra clave"
+"porque otra clave ya se ha renombrado así y no se permite renombrar varias "
+"claves con el mismo nombre"
 
 # Label: object.rename.override
 #: object.rename.override

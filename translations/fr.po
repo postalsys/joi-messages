@@ -15,8 +15,7 @@ msgstr ""
 # Label: any.custom
 #: any.custom
 msgid "{{#label}} failed custom validation because {{#error.message}}"
-msgstr ""
-"La validation personnalisée de {{#label}} a échoué car {{#error.message}}"
+msgstr "La validation personnalisée de {{#label}} a échoué : {{#error.message}}"
 
 # Label: any.default
 #: any.default
@@ -95,23 +94,19 @@ msgstr "{{#label}} contient une valeur exclue"
 msgid ""
 "{{#label}} does not contain at least one required match for type "
 "{:#patternLabel}"
-msgstr ""
-"{{#label}} ne contient aucune correspondance requise pour le type "
-"{:#patternLabel}"
+msgstr "{{#label}} ne contient aucun élément répondant aux exigences du type {:#patternLabel}"
 
 # Label: array.hasUnknown
 #: array.hasUnknown
 msgid "{{#label}} does not contain at least one required match"
-msgstr "{{#label}} ne contient aucune correspondance requise"
+msgstr "{{#label}} ne contient aucun élément répondant aux critères requis"
 
 # Label: array.includesRequiredBoth
 #: array.includesRequiredBoth
 msgid ""
 "{{#label}} does not contain {{#knownMisses}} and {{#unknownMisses}} other "
 "required value(s)"
-msgstr ""
-"Il manque à {{#label}} les valeurs {{#knownMisses}} ainsi que "
-"{{#unknownMisses}} autre(s) valeur(s) requise(s)"
+msgstr "Il manque à {{#label}} les valeurs {{#knownMisses}} ainsi que {{#unknownMisses}} {if(#unknownMisses > 1, \"autres valeurs requises\", \"autre valeur requise\")}"
 
 # Label: array.includesRequiredKnowns
 #: array.includesRequiredKnowns
@@ -121,7 +116,7 @@ msgstr "{{#label}} ne contient pas {{#knownMisses}}"
 # Label: array.includesRequiredUnknowns
 #: array.includesRequiredUnknowns
 msgid "{{#label}} does not contain {{#unknownMisses}} required value(s)"
-msgstr "Il manque à {{#label}} {{#unknownMisses}} valeur(s) requise(s)"
+msgstr "Il manque à {{#label}} {{#unknownMisses}} {if(#unknownMisses > 1, \"valeurs requises\", \"valeur requise\")}"
 
 # Label: array.length
 #: array.length
@@ -225,12 +220,12 @@ msgstr "date ISO 8601"
 # Label: date.format.javascript
 #: date.format.javascript
 msgid "timestamp or number of milliseconds"
-msgstr "horodatage ou nombre de millisecondes"
+msgstr "horodatage en millisecondes"
 
 # Label: date.format.unix
 #: date.format.unix
 msgid "timestamp or number of seconds"
-msgstr "horodatage ou nombre de secondes"
+msgstr "horodatage en secondes"
 
 # Label: object.and
 #: object.and
@@ -247,10 +242,7 @@ msgid ""
 "{{#label}} is invalid because {if(#subject.key, `\"` + #subject.key + `\" "
 "failed to ` + (#message || \"pass the assertion test\"), #message || \"the "
 "assertion failed\")}"
-msgstr ""
-"{{#label}} est invalide car {if(#subject.key, `la validation de \"` + "
-"#subject.key + `\" a échoué : ` + (#message || \"l'assertion n'est pas "
-"satisfaite\"), #message || \"l'assertion n'est pas satisfaite\")}"
+msgstr "{{#label}} est invalide : {if(#subject.key, `la validation de \"` + #subject.key + `\" a échoué : ` + (#message || \"l'assertion n'est pas satisfaite\"), #message || \"l'assertion n'est pas satisfaite\")}"
 
 # Label: object.base
 #: object.base
@@ -328,9 +320,7 @@ msgstr "{{#label}} doit être un objet RegExp"
 msgid ""
 "{{#label}} cannot rename {{:#from}} because multiple renames are disabled "
 "and another key was already renamed to {{:#to}}"
-msgstr ""
-"{{#label}} ne peut pas renommer {{:#from}} parce que les renommages "
-"multiples sont désactivés et qu'une autre clé a déjà été renommée en {{:#to}}"
+msgstr "{{#label}} ne peut pas renommer {{:#from}} parce que le renommage de plusieurs clés vers une même clé cible est désactivé et qu'une autre clé a déjà été renommée en {{:#to}}"
 
 # Label: object.rename.override
 #: object.rename.override
@@ -576,7 +566,7 @@ msgstr ""
 # Label: string.lowercase
 #: string.lowercase
 msgid "{{#label}} must only contain lowercase characters"
-msgstr "{{#label}} ne doit contenir que des caractères minuscules"
+msgstr "{{#label}} doit être en minuscules"
 
 # Label: string.max
 #: string.max
@@ -656,7 +646,7 @@ msgstr "{{#label}} doit être un URI relatif valide"
 # Label: string.uppercase
 #: string.uppercase
 msgid "{{#label}} must only contain uppercase characters"
-msgstr "{{#label}} ne doit contenir que des caractères majuscules"
+msgstr "{{#label}} doit être en majuscules"
 
 # Label: symbol.base
 #: symbol.base

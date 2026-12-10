@@ -16,9 +16,7 @@ msgstr ""
 # Label: any.custom
 #: any.custom
 msgid "{{#label}} failed custom validation because {{#error.message}}"
-msgstr ""
-"Niestandardowa walidacja {{#label}} nie powiodła się, ponieważ "
-"{{#error.message}}"
+msgstr "Niestandardowa walidacja {{#label}} nie powiodła się: {{#error.message}}"
 
 # Label: any.default
 #: any.default
@@ -97,14 +95,12 @@ msgstr "{{#label}} zawiera wykluczoną wartość"
 msgid ""
 "{{#label}} does not contain at least one required match for type "
 "{:#patternLabel}"
-msgstr ""
-"{{#label}} nie zawiera żadnego wymaganego dopasowania do typu "
-"{:#patternLabel}"
+msgstr "{{#label}} nie zawiera żadnego elementu spełniającego wymagania schematu {:#patternLabel}"
 
 # Label: array.hasUnknown
 #: array.hasUnknown
 msgid "{{#label}} does not contain at least one required match"
-msgstr "{{#label}} nie zawiera żadnego wymaganego dopasowania"
+msgstr "{{#label}} nie zawiera żadnego elementu spełniającego wymagania"
 
 # Label: array.includesRequiredBoth
 #: array.includesRequiredBoth
@@ -204,8 +200,7 @@ msgstr "{{#label}} musi być prawidłową datą"
 #: date.format
 msgid ""
 "{{#label}} must be in {msg(\"date.format.\" + #format) || #format} format"
-msgstr ""
-"{{#label}} musi być w formacie {msg(\"date.format.\" + #format) || #format}"
+msgstr "Wymagany format dla {{#label}}: {msg(\"date.format.\" + #format) || #format}"
 
 # Label: date.greater
 #: date.greater
@@ -235,12 +230,12 @@ msgstr "data ISO 8601"
 # Label: date.format.javascript
 #: date.format.javascript
 msgid "timestamp or number of milliseconds"
-msgstr "znacznik czasu lub liczba milisekund"
+msgstr "znacznik czasu w milisekundach"
 
 # Label: date.format.unix
 #: date.format.unix
 msgid "timestamp or number of seconds"
-msgstr "znacznik czasu lub liczba sekund"
+msgstr "znacznik czasu w sekundach"
 
 # Label: object.and
 #: object.and
@@ -257,11 +252,7 @@ msgid ""
 "{{#label}} is invalid because {if(#subject.key, `\"` + #subject.key + `\" "
 "failed to ` + (#message || \"pass the assertion test\"), #message || \"the "
 "assertion failed\")}"
-msgstr ""
-"{{#label}} jest nieprawidłowe, ponieważ {if(#subject.key, `sprawdzenie \"` "
-"+ #subject.key + `\" nie powiodło się: ` + (#message || \"warunek asercji "
-"nie został spełniony\"), #message || \"warunek asercji nie został "
-"spełniony\")}"
+msgstr "{{#label}} jest nieprawidłowe: {if(#subject.key, `sprawdzenie \"` + #subject.key + `\" nie powiodło się: ` + (#message || \"warunek asercji nie został spełniony\"), #message || \"warunek asercji nie został spełniony\")}"
 
 # Label: object.base
 #: object.base
@@ -344,9 +335,7 @@ msgstr "{{#label}} musi być obiektem RegExp"
 msgid ""
 "{{#label}} cannot rename {{:#from}} because multiple renames are disabled "
 "and another key was already renamed to {{:#to}}"
-msgstr ""
-"{{#label}} nie może zmienić nazwy klucza {{:#from}}, ponieważ wielokrotne "
-"zmiany nazw są wyłączone, a inny klucz otrzymał już nazwę {{:#to}}"
+msgstr "{{#label}} nie może zmienić nazwy klucza {{:#from}}, ponieważ wielu kluczom nie można nadać tej samej nazwy, a inny klucz otrzymał już nazwę {{:#to}}"
 
 # Label: object.rename.override
 #: object.rename.override
@@ -588,7 +577,7 @@ msgstr "Liczba znaków w {{#label}} musi wynosić {{#limit}}"
 # Label: string.lowercase
 #: string.lowercase
 msgid "{{#label}} must only contain lowercase characters"
-msgstr "{{#label}} może zawierać tylko małe litery"
+msgstr "Wszystkie litery w {{#label}} muszą być małe"
 
 # Label: string.max
 #: string.max
@@ -661,7 +650,7 @@ msgstr "{{#label}} musi być prawidłowym względnym identyfikatorem URI"
 # Label: string.uppercase
 #: string.uppercase
 msgid "{{#label}} must only contain uppercase characters"
-msgstr "{{#label}} może zawierać tylko wielkie litery"
+msgstr "Wszystkie litery w {{#label}} muszą być wielkie"
 
 # Label: symbol.base
 #: symbol.base

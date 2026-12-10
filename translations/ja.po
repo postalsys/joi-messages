@@ -203,12 +203,12 @@ msgstr "ISO 8601の日付"
 # Label: date.format.javascript
 #: date.format.javascript
 msgid "timestamp or number of milliseconds"
-msgstr "タイムスタンプまたはミリ秒数"
+msgstr "ミリ秒単位のタイムスタンプ"
 
 # Label: date.format.unix
 #: date.format.unix
 msgid "timestamp or number of seconds"
-msgstr "タイムスタンプまたは秒数"
+msgstr "秒単位のタイムスタンプ"
 
 # Label: object.and
 #: object.and

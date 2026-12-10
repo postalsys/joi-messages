@@ -466,7 +466,7 @@ msgstr "{{#label}} måste vara ett tal som JavaScript kan representera säkert"
 #: string.alphanum
 msgid "{{#label}} must only contain alpha-numeric characters"
 msgstr ""
-"{{#label}} får bara innehålla bokstäver (a–z, A–Z) och siffror (0–9)"
+"{{#label}} får bara innehålla bokstäver (a-z, A-Z) och siffror (0-9)"
 
 # Label: string.base
 #: string.base
@@ -584,7 +584,7 @@ msgstr ""
 #: string.token
 msgid "{{#label}} must only contain alpha-numeric and underscore characters"
 msgstr ""
-"{{#label}} får bara innehålla bokstäver (a–z, A–Z), siffror (0–9) och "
+"{{#label}} får bara innehålla bokstäver (a-z, A-Z), siffror (0-9) och "
 "understreck (_)"
 
 # Label: string.pattern.base

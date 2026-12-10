@@ -15,7 +15,7 @@ msgstr ""
 # Label: any.custom
 #: any.custom
 msgid "{{#label}} failed custom validation because {{#error.message}}"
-msgstr "{{#label}} failed custom validation because {{#error.message}}"
+msgstr "{{#label}} failed custom validation: {{#error.message}}"
 
 # Label: any.default
 #: any.default
@@ -88,12 +88,12 @@ msgstr "{{#label}} contains an excluded value"
 msgid ""
 "{{#label}} does not contain at least one required match for type "
 "{:#patternLabel}"
-msgstr "{{#label}} contains no required match for type {:#patternLabel}"
+msgstr "{{#label}} must contain at least one item matching type {:#patternLabel}"
 
 # Label: array.hasUnknown
 #: array.hasUnknown
 msgid "{{#label}} does not contain at least one required match"
-msgstr "{{#label}} contains no required match"
+msgstr "{{#label}} must contain at least one item matching the required schema"
 
 # Label: array.includesRequiredBoth
 #: array.includesRequiredBoth
@@ -211,12 +211,12 @@ msgstr "ISO 8601 date"
 # Label: date.format.javascript
 #: date.format.javascript
 msgid "timestamp or number of milliseconds"
-msgstr "timestamp or number of milliseconds"
+msgstr "timestamp (milliseconds)"
 
 # Label: date.format.unix
 #: date.format.unix
 msgid "timestamp or number of seconds"
-msgstr "timestamp or number of seconds"
+msgstr "timestamp (seconds)"
 
 # Label: object.and
 #: object.and
@@ -233,10 +233,7 @@ msgid ""
 "{{#label}} is invalid because {if(#subject.key, `\"` + #subject.key + `\" "
 "failed to ` + (#message || \"pass the assertion test\"), #message || \"the "
 "assertion failed\")}"
-msgstr ""
-"{{#label}} is invalid because {if(#subject.key, `\"` + #subject.key + `\" "
-"failed to ` + (#message || \"pass the assertion test\"), #message || \"the "
-"assertion failed\")}"
+msgstr "{{#label}} is invalid: {if(#subject.key, `\"` + #subject.key + `\" failed the assertion: ` + (#message || \"the value does not meet the requirement\"), #message || \"the assertion failed\")}"
 
 # Label: object.base
 #: object.base
@@ -308,9 +305,7 @@ msgstr "{{#label}} must be a RegExp object"
 msgid ""
 "{{#label}} cannot rename {{:#from}} because multiple renames are disabled "
 "and another key was already renamed to {{:#to}}"
-msgstr ""
-"{{#label}} cannot rename {{:#from}} because multiple renames are disabled "
-"and another key was already renamed to {{:#to}}"
+msgstr "{{#label}} cannot rename {{:#from}} because renaming multiple keys to the same name is disabled and another key was already renamed to {{:#to}}"
 
 # Label: object.rename.override
 #: object.rename.override
@@ -545,7 +540,7 @@ msgstr "{{#label}} must be {{#limit}} character{if(#limit == 1, \"\", \"s\")} lo
 # Label: string.lowercase
 #: string.lowercase
 msgid "{{#label}} must only contain lowercase characters"
-msgstr "{{#label}} must only contain lowercase characters"
+msgstr "{{#label}} must be in lowercase"
 
 # Label: string.max
 #: string.max
@@ -621,7 +616,7 @@ msgstr "{{#label}} must be a valid relative URI"
 # Label: string.uppercase
 #: string.uppercase
 msgid "{{#label}} must only contain uppercase characters"
-msgstr "{{#label}} must only contain uppercase characters"
+msgstr "{{#label}} must be in uppercase"
 
 # Label: symbol.base
 #: symbol.base

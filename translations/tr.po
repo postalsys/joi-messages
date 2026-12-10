@@ -74,7 +74,7 @@ msgstr "{{#label}} izin verilen türlerden birden fazlasına uyuyor"
 # Label: alternatives.types
 #: alternatives.types
 msgid "{{#label}} must be one of {{#types}}"
-msgstr "{{#label}} şu türlerden biri olmalı: {{#types}}"
+msgstr "{{#label}} şu türlerden birine ait olmalı: {{#types}}"
 
 # Label: array.base
 #: array.base
@@ -307,7 +307,8 @@ msgid ""
 "and another key was already renamed to {{:#to}}"
 msgstr ""
 "{{#label}}: {{:#from}} anahtarının adı {{:#to}} olarak değiştirilemez; "
-"başka bir anahtara zaten bu ad verilmiş"
+"başka bir anahtara zaten bu ad verilmiş ve birden fazla anahtara aynı adın "
+"verilmesine izin verilmiyor"
 
 # Label: object.rename.override
 #: object.rename.override

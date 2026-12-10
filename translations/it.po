@@ -335,7 +335,8 @@ msgid ""
 "and another key was already renamed to {{:#to}}"
 msgstr ""
 "In {{#label}}, non è possibile rinominare {{:#from}} in {{:#to}} perché "
-"un'altra chiave è già stata rinominata così"
+"un'altra chiave è già stata rinominata così e non è consentito assegnare "
+"lo stesso nome a più chiavi"
 
 # Label: object.rename.override
 #: object.rename.override
@@ -641,7 +642,7 @@ msgstr ""
 # Label: string.trim
 #: string.trim
 msgid "{{#label}} must not have leading or trailing whitespace"
-msgstr "{{#label}} non può iniziare o terminare con spazi bianchi"
+msgstr "{{#label}} non può iniziare o terminare con caratteri di spaziatura"
 
 # Label: string.uri
 #: string.uri

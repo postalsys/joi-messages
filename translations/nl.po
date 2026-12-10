@@ -15,7 +15,7 @@ msgstr ""
 # Label: any.custom
 #: any.custom
 msgid "{{#label}} failed custom validation because {{#error.message}}"
-msgstr "De aangepaste validatie van {{#label}} is mislukt omdat {{#error.message}}"
+msgstr "De aangepaste validatie van {{#label}} is mislukt: {{#error.message}}"
 
 # Label: any.default
 #: any.default
@@ -94,12 +94,12 @@ msgstr "{{#label}} bevat een uitgesloten waarde"
 msgid ""
 "{{#label}} does not contain at least one required match for type "
 "{:#patternLabel}"
-msgstr "{{#label}} bevat geen vereiste overeenkomst voor het type {:#patternLabel}"
+msgstr "{{#label}} bevat geen item dat aan de vereisten van het type {:#patternLabel} voldoet"
 
 # Label: array.hasUnknown
 #: array.hasUnknown
 msgid "{{#label}} does not contain at least one required match"
-msgstr "{{#label}} bevat geen vereiste overeenkomst"
+msgstr "{{#label}} bevat geen item dat aan de vereiste voorwaarden voldoet"
 
 # Label: array.includesRequiredBoth
 #: array.includesRequiredBoth
@@ -151,10 +151,7 @@ msgstr ""
 # Label: array.sort
 #: array.sort
 msgid "{{#label}} must be sorted in {#order} order by {{#by}}"
-msgstr ""
-"{{#label}} moet op {{#by}} gesorteerd zijn in de volgorde {if(#order == "
-"\"ascending\", \"oplopend\", if(#order == \"descending\", \"aflopend\", "
-"#order))}"
+msgstr "{{#label}} moet {if(#order == \"ascending\", \"oplopend\", if(#order == \"descending\", \"aflopend\", #order))} op {{#by}} gesorteerd zijn"
 
 # Label: array.sort.mismatching
 #: array.sort.mismatching
@@ -223,12 +220,12 @@ msgstr "ISO 8601-datum"
 # Label: date.format.javascript
 #: date.format.javascript
 msgid "timestamp or number of milliseconds"
-msgstr "tijdstempel of aantal milliseconden"
+msgstr "tijdstempel in milliseconden"
 
 # Label: date.format.unix
 #: date.format.unix
 msgid "timestamp or number of seconds"
-msgstr "tijdstempel of aantal seconden"
+msgstr "tijdstempel in seconden"
 
 # Label: object.and
 #: object.and
@@ -245,10 +242,7 @@ msgid ""
 "{{#label}} is invalid because {if(#subject.key, `\"` + #subject.key + `\" "
 "failed to ` + (#message || \"pass the assertion test\"), #message || \"the "
 "assertion failed\")}"
-msgstr ""
-"{{#label}} is ongeldig omdat {if(#subject.key, `de controle van \"` + "
-"#subject.key + `\" is mislukt: ` + (#message || \"er is niet aan de "
-"assertie voldaan\"), #message || \"er niet aan de assertie is voldaan\")}"
+msgstr "{{#label}} is ongeldig: {if(#subject.key, `de controle van \"` + #subject.key + `\" is mislukt: ` + (#message || \"er is niet aan de assertie voldaan\"), #message || \"er is niet aan de assertie voldaan\")}"
 
 # Label: object.base
 #: object.base
@@ -326,9 +320,7 @@ msgstr "{{#label}} moet een RegExp-object zijn"
 msgid ""
 "{{#label}} cannot rename {{:#from}} because multiple renames are disabled "
 "and another key was already renamed to {{:#to}}"
-msgstr ""
-"{{#label}} kan {{:#from}} niet hernoemen omdat meervoudig hernoemen is "
-"uitgeschakeld en een andere sleutel al hernoemd is naar {{:#to}}"
+msgstr "{{#label}} kan {{:#from}} niet hernoemen omdat het hernoemen van meerdere sleutels naar dezelfde doelsleutel is uitgeschakeld en een andere sleutel al hernoemd is naar {{:#to}}"
 
 # Label: object.rename.override
 #: object.rename.override
@@ -576,7 +568,7 @@ msgstr ""
 # Label: string.lowercase
 #: string.lowercase
 msgid "{{#label}} must only contain lowercase characters"
-msgstr "{{#label}} mag alleen kleine letters bevatten"
+msgstr "{{#label}} moet in kleine letters zijn geschreven"
 
 # Label: string.max
 #: string.max
@@ -658,7 +650,7 @@ msgstr "{{#label}} moet een geldige relatieve URI zijn"
 # Label: string.uppercase
 #: string.uppercase
 msgid "{{#label}} must only contain uppercase characters"
-msgstr "{{#label}} mag alleen hoofdletters bevatten"
+msgstr "{{#label}} moet in hoofdletters zijn geschreven"
 
 # Label: symbol.base
 #: symbol.base

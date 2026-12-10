@@ -15,9 +15,7 @@ msgstr ""
 # Label: any.custom
 #: any.custom
 msgid "{{#label}} failed custom validation because {{#error.message}}"
-msgstr ""
-"{{#label}} hat die benutzerdefinierte Validierung nicht bestanden, weil "
-"{{#error.message}}"
+msgstr "{{#label}} hat die benutzerdefinierte Validierung nicht bestanden: {{#error.message}}"
 
 # Label: any.default
 #: any.default
@@ -96,24 +94,19 @@ msgstr "{{#label}} enthält einen ausgeschlossenen Wert"
 msgid ""
 "{{#label}} does not contain at least one required match for type "
 "{:#patternLabel}"
-msgstr ""
-"{{#label}} enthält keinen der erforderlichen Treffer für den Typ "
-"{:#patternLabel}"
+msgstr "{{#label}} enthält kein Element, das den Anforderungen des Typs {:#patternLabel} entspricht"
 
 # Label: array.hasUnknown
 #: array.hasUnknown
 msgid "{{#label}} does not contain at least one required match"
-msgstr "{{#label}} enthält keinen der erforderlichen Treffer"
+msgstr "{{#label}} enthält kein Element, das die erforderlichen Bedingungen erfüllt"
 
 # Label: array.includesRequiredBoth
 #: array.includesRequiredBoth
 msgid ""
 "{{#label}} does not contain {{#knownMisses}} and {{#unknownMisses}} other "
 "required value(s)"
-msgstr ""
-"{{#label}} fehlen {{#knownMisses}} sowie {{#unknownMisses}} "
-"weitere{if(#unknownMisses == 1, \"r erforderlicher Wert\", \" "
-"erforderliche Werte\")}"
+msgstr "In {{#label}} fehlen {{#knownMisses}} sowie {{#unknownMisses}} weitere{if(#unknownMisses == 1, \"r erforderlicher Wert\", \" erforderliche Werte\")}"
 
 # Label: array.includesRequiredKnowns
 #: array.includesRequiredKnowns
@@ -157,10 +150,7 @@ msgstr ""
 # Label: array.sort
 #: array.sort
 msgid "{{#label}} must be sorted in {#order} order by {{#by}}"
-msgstr ""
-"{{#label}} muss nach {{#by}} in der Reihenfolge {if(#order == "
-"\"ascending\", \"aufsteigend\", if(#order == \"descending\", "
-"\"absteigend\", #order))} sortiert sein"
+msgstr "{{#label}} muss nach {{#by}} {if(#order == \"ascending\", \"aufsteigend\", if(#order == \"descending\", \"absteigend\", #order))} sortiert sein"
 
 # Label: array.sort.mismatching
 #: array.sort.mismatching
@@ -230,12 +220,12 @@ msgstr "ISO-8601-Datum"
 # Label: date.format.javascript
 #: date.format.javascript
 msgid "timestamp or number of milliseconds"
-msgstr "Zeitstempel oder Anzahl der Millisekunden"
+msgstr "Zeitstempel in Millisekunden"
 
 # Label: date.format.unix
 #: date.format.unix
 msgid "timestamp or number of seconds"
-msgstr "Zeitstempel oder Anzahl der Sekunden"
+msgstr "Zeitstempel in Sekunden"
 
 # Label: object.and
 #: object.and
@@ -252,11 +242,7 @@ msgid ""
 "{{#label}} is invalid because {if(#subject.key, `\"` + #subject.key + `\" "
 "failed to ` + (#message || \"pass the assertion test\"), #message || \"the "
 "assertion failed\")}"
-msgstr ""
-"{{#label}} ist ungültig, weil {if(#subject.key, `die Prüfung von \"` + "
-"#subject.key + `\" fehlgeschlagen ist: ` + (#message || \"die Zusicherung "
-"wurde nicht erfüllt\"), #message || \"die Zusicherung nicht erfüllt "
-"wurde\")}"
+msgstr "{{#label}} ist ungültig: {if(#subject.key, `die Prüfung von \"` + #subject.key + `\" ist fehlgeschlagen: ` + (#message || \"die Zusicherung wurde nicht erfüllt\"), #message || \"die Zusicherung wurde nicht erfüllt\")}"
 
 # Label: object.base
 #: object.base
@@ -330,10 +316,7 @@ msgstr "{{#label}} muss ein RegExp-Objekt sein"
 msgid ""
 "{{#label}} cannot rename {{:#from}} because multiple renames are disabled "
 "and another key was already renamed to {{:#to}}"
-msgstr ""
-"{{#label}} kann {{:#from}} nicht umbenennen, da Mehrfachumbenennungen "
-"deaktiviert sind und ein anderer Schlüssel bereits in {{:#to}} umbenannt "
-"wurde"
+msgstr "{{#label}} kann {{:#from}} nicht umbenennen, da nicht mehrere Schlüssel denselben Zielnamen erhalten dürfen und ein anderer Schlüssel bereits in {{:#to}} umbenannt wurde"
 
 # Label: object.rename.override
 #: object.rename.override
@@ -577,7 +560,7 @@ msgstr "{{#label}} muss {{#limit}} Zeichen lang sein"
 # Label: string.lowercase
 #: string.lowercase
 msgid "{{#label}} must only contain lowercase characters"
-msgstr "{{#label}} darf nur Kleinbuchstaben enthalten"
+msgstr "{{#label}} muss in Kleinbuchstaben geschrieben sein"
 
 # Label: string.max
 #: string.max
@@ -650,7 +633,7 @@ msgstr "{{#label}} muss eine gültige relative URI sein"
 # Label: string.uppercase
 #: string.uppercase
 msgid "{{#label}} must only contain uppercase characters"
-msgstr "{{#label}} darf nur Großbuchstaben enthalten"
+msgstr "{{#label}} muss in Großbuchstaben geschrieben sein"
 
 # Label: symbol.base
 #: symbol.base

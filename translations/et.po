@@ -15,17 +15,17 @@ msgstr ""
 # Label: any.custom
 #: any.custom
 msgid "{{#label}} failed custom validation because {{#error.message}}"
-msgstr "{{#label}} kohandatud valideerimine ebaõnnestus, sest {{#error.message}}"
+msgstr "Välja {{#label}} kohandatud valideerimine ebaõnnestus: {{#error.message}}"
 
 # Label: any.default
 #: any.default
 msgid "{{#label}} threw an error when running default method"
-msgstr "{{#label}} vaikeväärtuse määramise meetodi käivitamisel tekkis viga"
+msgstr "Välja {{#label}} vaikeväärtuse määramise meetodi käivitamisel tekkis viga"
 
 # Label: any.failover
 #: any.failover
 msgid "{{#label}} threw an error when running failover method"
-msgstr "{{#label}} asendusväärtuse määramise meetodi käivitamisel tekkis viga"
+msgstr "Välja {{#label}} asendusväärtuse määramise meetodi käivitamisel tekkis viga"
 
 # Label: any.invalid
 #: any.invalid
@@ -43,7 +43,7 @@ msgstr ""
 # Label: any.ref
 #: any.ref
 msgid "{{#label}} {{#arg}} references {{:#ref}} which {{#reason}}"
-msgstr "{{#label}} argument {{#arg}} viitab väärtusele {{:#ref}}, mis {{#reason}}"
+msgstr "Välja {{#label}} argument {{#arg}} viitab väärtusele {{:#ref}}: {{#reason}}"
 
 # Label: any.required
 #: any.required
@@ -90,12 +90,12 @@ msgstr "{{#label}} sisaldab välistatud väärtust"
 msgid ""
 "{{#label}} does not contain at least one required match for type "
 "{:#patternLabel}"
-msgstr "{{#label}} ei sisalda ühtegi nõutavat vastet tüübile {:#patternLabel}"
+msgstr "Massiiv {{#label}} ei sisalda ühtegi tüübi {:#patternLabel} nõuetele vastavat elementi"
 
 # Label: array.hasUnknown
 #: array.hasUnknown
 msgid "{{#label}} does not contain at least one required match"
-msgstr "{{#label}} ei sisalda ühtegi nõutavat vastet"
+msgstr "Massiiv {{#label}} ei sisalda ühtegi nõuetele vastavat elementi"
 
 # Label: array.includesRequiredBoth
 #: array.includesRequiredBoth
@@ -147,12 +147,12 @@ msgstr ""
 # Label: array.sort.mismatching
 #: array.sort.mismatching
 msgid "{{#label}} cannot be sorted due to mismatching types"
-msgstr "{{#label}} ei saa sortida ühildumatute tüüpide tõttu"
+msgstr "Massiivi {{#label}} ei saa sortida ühildumatute tüüpide tõttu"
 
 # Label: array.sort.unsupported
 #: array.sort.unsupported
 msgid "{{#label}} cannot be sorted due to unsupported type {#type}"
-msgstr "{{#label}} ei saa sortida, sest tüüp {#type} ei ole toetatud"
+msgstr "Massiivi {{#label}} ei saa sortida, sest tüüp {#type} ei ole toetatud"
 
 # Label: array.sparse
 #: array.sparse
@@ -178,9 +178,7 @@ msgstr "{{#label}} peab olema kehtiv kuupäev"
 #: date.format
 msgid ""
 "{{#label}} must be in {msg(\"date.format.\" + #format) || #format} format"
-msgstr ""
-"{{#label}} peab olema vormingus {msg(\"date.format.\" + #format) || "
-"#format}"
+msgstr "Välja {{#label}} nõutav vorming: {msg(\"date.format.\" + #format) || #format}"
 
 # Label: date.greater
 #: date.greater
@@ -210,12 +208,12 @@ msgstr "ISO 8601 kuupäev"
 # Label: date.format.javascript
 #: date.format.javascript
 msgid "timestamp or number of milliseconds"
-msgstr "ajatempel või millisekundite arv"
+msgstr "ajatempel millisekundites"
 
 # Label: date.format.unix
 #: date.format.unix
 msgid "timestamp or number of seconds"
-msgstr "ajatempel või sekundite arv"
+msgstr "ajatempel sekundites"
 
 # Label: object.and
 #: object.and
@@ -232,10 +230,7 @@ msgid ""
 "{{#label}} is invalid because {if(#subject.key, `\"` + #subject.key + `\" "
 "failed to ` + (#message || \"pass the assertion test\"), #message || \"the "
 "assertion failed\")}"
-msgstr ""
-"{{#label}} on kehtetu, sest {if(#subject.key, `\"` + #subject.key + `\" ei "
-"läbinud kontrolli: ` + (#message || \"kontrolltingimus ei ole täidetud\"), "
-"#message || \"kontrolltingimus ei ole täidetud\")}"
+msgstr "{{#label}} on kehtetu: {if(#subject.key, `\"` + #subject.key + `\" ei läbinud kontrolli: ` + (#message || \"kontrolltingimus ei ole täidetud\"), #message || \"kontrolltingimus ei ole täidetud\")}"
 
 # Label: object.base
 #: object.base
@@ -245,7 +240,7 @@ msgstr "{{#label}} peab olema {{#type}} tüüpi"
 # Label: object.instance
 #: object.instance
 msgid "{{#label}} must be an instance of {{:#type}}"
-msgstr "{{#label}} peab olema {{:#type}} eksemplar"
+msgstr "{{#label}} peab olema tüübi {{:#type}} eksemplar"
 
 # Label: object.length
 #: object.length
@@ -292,7 +287,7 @@ msgstr ""
 # Label: object.pattern.match
 #: object.pattern.match
 msgid "{{#label}} keys failed to match pattern requirements"
-msgstr "{{#label}} võtmed ei vastanud mustri nõuetele"
+msgstr "Välja {{#label}} võtmed ei vastanud mustri nõuetele"
 
 # Label: object.refType
 #: object.refType
@@ -309,27 +304,20 @@ msgstr "{{#label}} peab olema RegExp-objekt"
 msgid ""
 "{{#label}} cannot rename {{:#from}} because multiple renames are disabled "
 "and another key was already renamed to {{:#to}}"
-msgstr ""
-"{{#label}} ei saa võtit {{:#from}} ümber nimetada, sest mitme võtme "
-"ümbernimetamine samaks nimeks on keelatud ja teine võti on juba ümber "
-"nimetatud nimeks {{:#to}}"
+msgstr "Väljal {{#label}} ei saa võtit {{:#from}} ümber nimetada, sest mitme võtme ümbernimetamine samaks nimeks on keelatud ja teine võti on juba ümber nimetatud nimeks {{:#to}}"
 
 # Label: object.rename.override
 #: object.rename.override
 msgid ""
 "{{#label}} cannot rename {{:#from}} because override is disabled and target "
 "{{:#to}} exists"
-msgstr ""
-"{{#label}} ei saa võtit {{:#from}} ümber nimetada, sest ülekirjutamine on "
-"keelatud ja sihtvõti {{:#to}} on juba olemas"
+msgstr "Väljal {{#label}} ei saa võtit {{:#from}} ümber nimetada, sest ülekirjutamine on keelatud ja sihtvõti {{:#to}} on juba olemas"
 
 # Label: object.rename.proto
 #: object.rename.proto
 msgid ""
 "{{#label}} cannot rename {{:#from}} because target {{:#to}} is a reserved key"
-msgstr ""
-"{{#label}} ei saa võtit {{:#from}} ümber nimetada, sest sihtvõti {{:#to}} "
-"on reserveeritud"
+msgstr "Väljal {{#label}} ei saa võtit {{:#from}} ümber nimetada, sest sihtvõti {{:#to}} on reserveeritud"
 
 # Label: object.schema
 #: object.schema
@@ -339,7 +327,7 @@ msgstr "{{#label}} peab olema {{#type}} tüüpi Joi skeem"
 # Label: object.with
 #: object.with
 msgid "{{:#mainWithLabel}} missing required peer {{:#peerWithLabel}}"
-msgstr "{{:#mainWithLabel}} korral puudub nõutav kaasnev võti {{:#peerWithLabel}}"
+msgstr "Võtme {{:#mainWithLabel}} korral puudub nõutav kaasnev võti {{:#peerWithLabel}}"
 
 # Label: object.without
 #: object.without
@@ -357,7 +345,7 @@ msgstr ""
 # Label: function.arity
 #: function.arity
 msgid "{{#label}} must have an arity of {{#n}}"
-msgstr "{{#label}} parameetrite arv peab olema {{#n}}"
+msgstr "Funktsiooni {{#label}} parameetrite arv peab olema {{#n}}"
 
 # Label: function.class
 #: function.class
@@ -367,12 +355,12 @@ msgstr "{{#label}} peab olema klass"
 # Label: function.maxArity
 #: function.maxArity
 msgid "{{#label}} must have an arity lesser or equal to {{#n}}"
-msgstr "{{#label}} parameetrite arv võib olla kuni {{#n}}"
+msgstr "Funktsiooni {{#label}} parameetrite arv võib olla kuni {{#n}}"
 
 # Label: function.minArity
 #: function.minArity
 msgid "{{#label}} must have an arity greater or equal to {{#n}}"
-msgstr "{{#label}} parameetrite arv peab olema vähemalt {{#n}}"
+msgstr "Funktsiooni {{#label}} parameetrite arv peab olema vähemalt {{#n}}"
 
 # Label: link.depth
 #: link.depth
@@ -422,7 +410,7 @@ msgstr "{{#label}} peab olema suurem kui {{#limit}} või sellega võrdne"
 # Label: number.multiple
 #: number.multiple
 msgid "{{#label}} must be a multiple of {{#multiple}}"
-msgstr "{{#label}} peab olema {{#multiple}} kordne"
+msgstr "{{#label}} peab olema arvu {{#multiple}} kordne"
 
 # Label: number.negative
 #: number.negative
@@ -472,7 +460,7 @@ msgstr "{{#label}} peab olema kehtiv krediitkaardinumber"
 # Label: string.dataUri
 #: string.dataUri
 msgid "{{#label}} must be a valid dataUri string"
-msgstr "{{#label}} peab olema kehtiv andme-URI sõne"
+msgstr "{{#label}} peab olema kehtiv andme-URI"
 
 # Label: string.domain
 #: string.domain
@@ -543,23 +531,23 @@ msgstr "{{#label}} peab olema kehtiv ISO 8601 kestus"
 # Label: string.length
 #: string.length
 msgid "{{#label}} length must be {{#limit}} characters long"
-msgstr "{{#label}} pikkus peab olema {{#limit}} tähemärki"
+msgstr "Välja {{#label}} pikkus peab olema {{#limit}} {if(#limit == 1, \"tähemärk\", \"tähemärki\")}"
 
 # Label: string.lowercase
 #: string.lowercase
 msgid "{{#label}} must only contain lowercase characters"
-msgstr "{{#label}} tähed peavad olema väiketähed"
+msgstr "Välja {{#label}} tähed peavad olema väiketähed"
 
 # Label: string.max
 #: string.max
 msgid ""
 "{{#label}} length must be less than or equal to {{#limit}} characters long"
-msgstr "{{#label}} pikkus võib olla kuni {{#limit}} tähemärki"
+msgstr "Välja {{#label}} pikkus võib olla kuni {{#limit}} {if(#limit == 1, \"tähemärk\", \"tähemärki\")}"
 
 # Label: string.min
 #: string.min
 msgid "{{#label}} length must be at least {{#limit}} characters long"
-msgstr "{{#label}} pikkus peab olema vähemalt {{#limit}} tähemärki"
+msgstr "Välja {{#label}} pikkus peab olema vähemalt {{#limit}} {if(#limit == 1, \"tähemärk\", \"tähemärki\")}"
 
 # Label: string.normalize
 #: string.normalize
@@ -582,7 +570,7 @@ msgstr "{{#label}} väärtusega {:[.]} ei vasta nõutavale mustrile: {{#regex}}"
 # Label: string.pattern.name
 #: string.pattern.name
 msgid "{{#label}} with value {:[.]} fails to match the {{#name}} pattern"
-msgstr "{{#label}} väärtusega {:[.]} ei vasta {{#name}} mustrile"
+msgstr "{{#label}} väärtusega {:[.]} ei vasta mustrile {{#name}}"
 
 # Label: string.pattern.invert.base
 #: string.pattern.invert.base
@@ -597,7 +585,7 @@ msgstr "{{#label}} väärtusega {:[.]} vastab keelatud mustrile {{#name}}"
 # Label: string.trim
 #: string.trim
 msgid "{{#label}} must not have leading or trailing whitespace"
-msgstr "{{#label}} alguses ega lõpus ei tohi olla tühimärke"
+msgstr "Välja {{#label}} alguses ega lõpus ei tohi olla tühimärke"
 
 # Label: string.uri
 #: string.uri
@@ -618,7 +606,7 @@ msgstr "{{#label}} peab olema kehtiv suhteline URI"
 # Label: string.uppercase
 #: string.uppercase
 msgid "{{#label}} must only contain uppercase characters"
-msgstr "{{#label}} tähed peavad olema suurtähed"
+msgstr "Välja {{#label}} tähed peavad olema suurtähed"
 
 # Label: symbol.base
 #: symbol.base
@@ -638,14 +626,14 @@ msgstr "{{#label}} peab olema puhver või sõne"
 # Label: binary.length
 #: binary.length
 msgid "{{#label}} must be {{#limit}} bytes"
-msgstr "{{#label}} pikkus peab olema {{#limit}} baiti"
+msgstr "Välja {{#label}} pikkus peab olema {{#limit}} {if(#limit == 1, \"bait\", \"baiti\")}"
 
 # Label: binary.max
 #: binary.max
 msgid "{{#label}} must be less than or equal to {{#limit}} bytes"
-msgstr "{{#label}} pikkus võib olla kuni {{#limit}} baiti"
+msgstr "Välja {{#label}} pikkus võib olla kuni {{#limit}} {if(#limit == 1, \"bait\", \"baiti\")}"
 
 # Label: binary.min
 #: binary.min
 msgid "{{#label}} must be at least {{#limit}} bytes"
-msgstr "{{#label}} pikkus peab olema vähemalt {{#limit}} baiti"
+msgstr "Välja {{#label}} pikkus peab olema vähemalt {{#limit}} {if(#limit == 1, \"bait\", \"baiti\")}"

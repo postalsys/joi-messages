@@ -9,6 +9,7 @@ package-lock.json
 # Build output
 dist/
 coverage/
+build/
 
 # Logs
 *.log

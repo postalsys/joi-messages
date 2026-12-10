@@ -1,0 +1,26 @@
+{
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["status", "summary", "languages_reviewed", "changes", "unresolved"],
+    "properties": {
+        "status": { "type": "string", "enum": ["complete", "blocked"] },
+        "summary": { "type": "string" },
+        "languages_reviewed": { "type": "array", "items": { "type": "string" } },
+        "changes": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["language", "codes", "before", "after", "reason"],
+                "properties": {
+                    "language": { "type": "string" },
+                    "codes": { "type": "string" },
+                    "before": { "type": "string" },
+                    "after": { "type": "string" },
+                    "reason": { "type": "string" }
+                }
+            }
+        },
+        "unresolved": { "type": "array", "items": { "type": "string" } }
+    }
+}
