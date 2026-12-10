@@ -1,0 +1,646 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.2\n"
+
+# Label: any.custom
+#: any.custom
+msgid "{{#label}} failed custom validation because {{#error.message}}"
+msgstr "Kenttä {{#label}} ei läpäissyt mukautettua tarkistusta: {{#error.message}}"
+
+# Label: any.default
+#: any.default
+msgid "{{#label}} threw an error when running default method"
+msgstr "Kentän {{#label}} oletusarvon määrittävä metodi aiheutti virheen"
+
+# Label: any.failover
+#: any.failover
+msgid "{{#label}} threw an error when running failover method"
+msgstr "Kentän {{#label}} korvaavan arvon määrittävä metodi aiheutti virheen"
+
+# Label: any.invalid
+#: any.invalid
+msgid "{{#label}} contains an invalid value"
+msgstr "Kenttä {{#label}} sisältää virheellisen arvon"
+
+# Label: any.only
+#: any.only
+msgid "{{#label}} must be {if(#valids.length == 1, \"\", \"one of \")}{{#valids}}"
+msgstr ""
+"Kentän {{#label}} on oltava {if(#valids.length == 1, \"\", \"jokin "
+"seuraavista: \")}{{#valids}}"
+
+# Label: any.ref
+#: any.ref
+msgid "{{#label}} {{#arg}} references {{:#ref}} which {{#reason}}"
+msgstr "Kentän {{#label}} argumentti {{#arg}} viittaa arvoon {{:#ref}}: {{#reason}}"
+
+# Label: any.required
+#: any.required
+msgid "{{#label}} is required"
+msgstr "Kenttä {{#label}} on pakollinen"
+
+# Label: any.unknown, object.unknown
+#: any.unknown object.unknown
+msgid "{{#label}} is not allowed"
+msgstr "Kenttä {{#label}} ei ole sallittu"
+
+# Label: alternatives.all
+#: alternatives.all
+msgid "{{#label}} does not match all of the required types"
+msgstr "Kenttä {{#label}} ei vastaa kaikkia vaadittuja tyyppejä"
+
+# Label: alternatives.any, alternatives.match, array.includes
+#: alternatives.any alternatives.match array.includes
+msgid "{{#label}} does not match any of the allowed types"
+msgstr "Kenttä {{#label}} ei vastaa yhtäkään sallituista tyypeistä"
+
+# Label: alternatives.one
+#: alternatives.one
+msgid "{{#label}} matches more than one allowed type"
+msgstr "Kenttä {{#label}} vastaa useampaa kuin yhtä sallittua tyyppiä"
+
+# Label: alternatives.types
+#: alternatives.types
+msgid "{{#label}} must be one of {{#types}}"
+msgstr "Kentän {{#label}} on oltava jotakin seuraavista tyypeistä: {{#types}}"
+
+# Label: array.base
+#: array.base
+msgid "{{#label}} must be an array"
+msgstr "Kentän {{#label}} on oltava taulukko"
+
+# Label: array.excludes
+#: array.excludes
+msgid "{{#label}} contains an excluded value"
+msgstr "Kenttä {{#label}} sisältää kielletyn arvon"
+
+# Label: array.hasKnown
+#: array.hasKnown
+msgid ""
+"{{#label}} does not contain at least one required match for type "
+"{:#patternLabel}"
+msgstr "Kenttä {{#label}} ei sisällä yhtään tyypin {:#patternLabel} vaatimukset täyttävää alkiota"
+
+# Label: array.hasUnknown
+#: array.hasUnknown
+msgid "{{#label}} does not contain at least one required match"
+msgstr "Kenttä {{#label}} ei sisällä yhtään vaatimukset täyttävää alkiota"
+
+# Label: array.includesRequiredBoth
+#: array.includesRequiredBoth
+msgid ""
+"{{#label}} does not contain {{#knownMisses}} and {{#unknownMisses}} other "
+"required value(s)"
+msgstr "Kentästä {{#label}} puuttuu {{#knownMisses}} sekä {{#unknownMisses}} {if(#unknownMisses == 1, \"muu vaadittu arvo\", \"muuta vaadittua arvoa\")}"
+
+# Label: array.includesRequiredKnowns
+#: array.includesRequiredKnowns
+msgid "{{#label}} does not contain {{#knownMisses}}"
+msgstr "Kentästä {{#label}} puuttuu {{#knownMisses}}"
+
+# Label: array.includesRequiredUnknowns
+#: array.includesRequiredUnknowns
+msgid "{{#label}} does not contain {{#unknownMisses}} required value(s)"
+msgstr "Kentästä {{#label}} puuttuu {{#unknownMisses}} {if(#unknownMisses == 1, \"vaadittu arvo\", \"vaadittua arvoa\")}"
+
+# Label: array.length
+#: array.length
+msgid "{{#label}} must contain {{#limit}} items"
+msgstr "Kentän {{#label}} alkioiden määrän on oltava {{#limit}}"
+
+# Label: array.max
+#: array.max
+msgid "{{#label}} must contain less than or equal to {{#limit}} items"
+msgstr "Kentän {{#label}} alkioiden määrä saa olla enintään {{#limit}}"
+
+# Label: array.min
+#: array.min
+msgid "{{#label}} must contain at least {{#limit}} items"
+msgstr "Kentän {{#label}} alkioiden määrän on oltava vähintään {{#limit}}"
+
+# Label: array.orderedLength
+#: array.orderedLength
+msgid "{{#label}} must contain at most {{#limit}} items"
+msgstr "Kentän {{#label}} alkioiden määrä saa olla enintään {{#limit}}"
+
+# Label: array.sort
+#: array.sort
+msgid "{{#label}} must be sorted in {#order} order by {{#by}}"
+msgstr ""
+"Kentän {{#label}} on oltava lajiteltu {if(#order == \"ascending\", "
+"\"nousevaan\", if(#order == \"descending\", \"laskevaan\", #order))} "
+"järjestykseen (lajitteluperuste: {{#by}})"
+
+# Label: array.sort.mismatching
+#: array.sort.mismatching
+msgid "{{#label}} cannot be sorted due to mismatching types"
+msgstr ""
+"Kenttää {{#label}} ei voi lajitella, koska sen alkioiden tyypit eivät ole "
+"yhteensopivia"
+
+# Label: array.sort.unsupported
+#: array.sort.unsupported
+msgid "{{#label}} cannot be sorted due to unsupported type {#type}"
+msgstr "Kenttää {{#label}} ei voi lajitella, koska tyyppiä {#type} ei tueta"
+
+# Label: array.sparse
+#: array.sparse
+msgid "{{#label}} must not be a sparse array item"
+msgstr "Kenttä {{#label}} ei saa olla määrittelemätön (undefined) taulukon alkio"
+
+# Label: array.unique
+#: array.unique
+msgid "{{#label}} contains a duplicate value"
+msgstr "Kenttä {{#label}} sisältää toistuvan arvon"
+
+# Label: boolean.base
+#: boolean.base
+msgid "{{#label}} must be a boolean"
+msgstr "Kentän {{#label}} on oltava totuusarvo"
+
+# Label: date.base
+#: date.base
+msgid "{{#label}} must be a valid date"
+msgstr "Kentän {{#label}} on oltava kelvollinen päivämäärä"
+
+# Label: date.format
+#: date.format
+msgid "{{#label}} must be in {msg(\"date.format.\" + #format) || #format} format"
+msgstr ""
+"Kentän {{#label}} on oltava seuraavassa muodossa: {msg(\"date.format.\" + "
+"#format) || #format}"
+
+# Label: date.greater
+#: date.greater
+msgid "{{#label}} must be greater than {{:#limit}}"
+msgstr "Kentän {{#label}} on oltava myöhäisempi kuin {{:#limit}}"
+
+# Label: date.less
+#: date.less
+msgid "{{#label}} must be less than {{:#limit}}"
+msgstr "Kentän {{#label}} on oltava aikaisempi kuin {{:#limit}}"
+
+# Label: date.max
+#: date.max
+msgid "{{#label}} must be less than or equal to {{:#limit}}"
+msgstr "Kenttä {{#label}} ei saa olla myöhäisempi kuin {{:#limit}}"
+
+# Label: date.min
+#: date.min
+msgid "{{#label}} must be greater than or equal to {{:#limit}}"
+msgstr "Kenttä {{#label}} ei saa olla aikaisempi kuin {{:#limit}}"
+
+# Label: date.format.iso
+#: date.format.iso
+msgid "ISO 8601 date"
+msgstr "ISO 8601 -päivämäärä"
+
+# Label: date.format.javascript
+#: date.format.javascript
+msgid "timestamp or number of milliseconds"
+msgstr "aikaleima millisekunteina"
+
+# Label: date.format.unix
+#: date.format.unix
+msgid "timestamp or number of seconds"
+msgstr "aikaleima sekunteina"
+
+# Label: object.and
+#: object.and
+msgid ""
+"{{#label}} contains {{#presentWithLabels}} without its required peers "
+"{{#missingWithLabels}}"
+msgstr ""
+"Kenttä {{#label}} sisältää avaimet {{#presentWithLabels}} ilman niiden "
+"kanssa vaadittuja avaimia {{#missingWithLabels}}"
+
+# Label: object.assert
+#: object.assert
+msgid ""
+"{{#label}} is invalid because {if(#subject.key, `\"` + #subject.key + `\" "
+"failed to ` + (#message || \"pass the assertion test\"), #message || \"the "
+"assertion failed\")}"
+msgstr "Kenttä {{#label}} on virheellinen: {if(#subject.key, `\"` + #subject.key + `\" ei läpäissyt tarkistusta: ` + (#message || \"ehto ei täyttynyt\"), #message || \"ehto ei täyttynyt\")}"
+
+# Label: object.base
+#: object.base
+msgid "{{#label}} must be of type {{#type}}"
+msgstr "Kentän {{#label}} on oltava tyyppiä {{#type}}"
+
+# Label: object.instance
+#: object.instance
+msgid "{{#label}} must be an instance of {{:#type}}"
+msgstr "Kentän {{#label}} on oltava luokan {{:#type}} instanssi"
+
+# Label: object.length
+#: object.length
+msgid "{{#label}} must have {{#limit}} key{if(#limit == 1, \"\", \"s\")}"
+msgstr "Kentän {{#label}} avainten määrän on oltava {{#limit}}"
+
+# Label: object.max
+#: object.max
+msgid ""
+"{{#label}} must have less than or equal to {{#limit}} key{if(#limit == 1, "
+"\"\", \"s\")}"
+msgstr "Kentän {{#label}} avainten määrä saa olla enintään {{#limit}}"
+
+# Label: object.min
+#: object.min
+msgid "{{#label}} must have at least {{#limit}} key{if(#limit == 1, \"\", \"s\")}"
+msgstr "Kentän {{#label}} avainten määrän on oltava vähintään {{#limit}}"
+
+# Label: object.missing
+#: object.missing
+msgid "{{#label}} must contain at least one of {{#peersWithLabels}}"
+msgstr ""
+"Kentän {{#label}} on sisällettävä vähintään yksi seuraavista avaimista: "
+"{{#peersWithLabels}}"
+
+# Label: object.nand
+#: object.nand
+msgid "{{:#mainWithLabel}} must not exist simultaneously with {{#peersWithLabels}}"
+msgstr ""
+"Avain {{:#mainWithLabel}} ei saa esiintyä yhtä aikaa kaikkien seuraavien "
+"avainten kanssa: {{#peersWithLabels}}"
+
+# Label: object.oxor
+#: object.oxor
+msgid ""
+"{{#label}} contains a conflict between optional exclusive peers "
+"{{#peersWithLabels}}"
+msgstr ""
+"Kentässä {{#label}} on ristiriita toisensa poissulkevien valinnaisten "
+"avainten välillä: {{#peersWithLabels}}"
+
+# Label: object.pattern.match
+#: object.pattern.match
+msgid "{{#label}} keys failed to match pattern requirements"
+msgstr "Kentän {{#label}} avaimet eivät vastaa mallin vaatimuksia"
+
+# Label: object.refType
+#: object.refType
+msgid "{{#label}} must be a Joi reference"
+msgstr "Kentän {{#label}} on oltava Joi-viittaus"
+
+# Label: object.regex
+#: object.regex
+msgid "{{#label}} must be a RegExp object"
+msgstr "Kentän {{#label}} on oltava RegExp-olio"
+
+# Label: object.rename.multiple
+#: object.rename.multiple
+msgid ""
+"{{#label}} cannot rename {{:#from}} because multiple renames are disabled "
+"and another key was already renamed to {{:#to}}"
+msgstr "Kentässä {{#label}} ei voi nimetä avainta {{:#from}} uudelleen, koska usean avaimen nimeäminen samannimiseksi on estetty ja toinen avain on jo nimetty uudelleen nimeksi {{:#to}}"
+
+# Label: object.rename.override
+#: object.rename.override
+msgid ""
+"{{#label}} cannot rename {{:#from}} because override is disabled and target "
+"{{:#to}} exists"
+msgstr ""
+"Kentässä {{#label}} ei voi nimetä avainta {{:#from}} uudelleen, koska "
+"korvaaminen on estetty ja kohdeavain {{:#to}} on jo olemassa"
+
+# Label: object.rename.proto
+#: object.rename.proto
+msgid ""
+"{{#label}} cannot rename {{:#from}} because target {{:#to}} is a reserved "
+"key"
+msgstr ""
+"Kentässä {{#label}} ei voi nimetä avainta {{:#from}} uudelleen, koska "
+"kohdeavain {{:#to}} on varattu"
+
+# Label: object.schema
+#: object.schema
+msgid "{{#label}} must be a Joi schema of {{#type}} type"
+msgstr "Kentän {{#label}} on oltava tyypin {{#type}} Joi-skeema"
+
+# Label: object.with
+#: object.with
+msgid "{{:#mainWithLabel}} missing required peer {{:#peerWithLabel}}"
+msgstr ""
+"Avaimen {{:#mainWithLabel}} kanssa vaadittu avain {{:#peerWithLabel}} "
+"puuttuu"
+
+# Label: object.without
+#: object.without
+msgid "{{:#mainWithLabel}} conflict with forbidden peer {{:#peerWithLabel}}"
+msgstr ""
+"Avain {{:#mainWithLabel}} ei saa esiintyä yhdessä avaimen "
+"{{:#peerWithLabel}} kanssa"
+
+# Label: object.xor
+#: object.xor
+msgid "{{#label}} contains a conflict between exclusive peers {{#peersWithLabels}}"
+msgstr ""
+"Kentässä {{#label}} on ristiriita toisensa poissulkevien avainten välillä: "
+"{{#peersWithLabels}}"
+
+# Label: function.arity
+#: function.arity
+msgid "{{#label}} must have an arity of {{#n}}"
+msgstr "Kentän {{#label}} parametrien määrän on oltava {{#n}}"
+
+# Label: function.class
+#: function.class
+msgid "{{#label}} must be a class"
+msgstr "Kentän {{#label}} on oltava luokka"
+
+# Label: function.maxArity
+#: function.maxArity
+msgid "{{#label}} must have an arity lesser or equal to {{#n}}"
+msgstr "Kentän {{#label}} parametrien määrä saa olla enintään {{#n}}"
+
+# Label: function.minArity
+#: function.minArity
+msgid "{{#label}} must have an arity greater or equal to {{#n}}"
+msgstr "Kentän {{#label}} parametrien määrän on oltava vähintään {{#n}}"
+
+# Label: link.depth
+#: link.depth
+msgid "{{#label}} exceeds maximum recursion depth supported by the runtime"
+msgstr ""
+"Kenttä {{#label}} ylittää ajonaikaisen ympäristön tukeman suurimman "
+"rekursiosyvyyden"
+
+# Label: link.maxRecursion
+#: link.maxRecursion
+msgid "{{#label}} exceeds maximum recursion depth of {{#limit}}"
+msgstr "Kenttä {{#label}} ylittää suurimman sallitun rekursiosyvyyden ({{#limit}})"
+
+# Label: number.base
+#: number.base
+msgid "{{#label}} must be a number"
+msgstr "Kentän {{#label}} on oltava luku"
+
+# Label: number.greater
+#: number.greater
+msgid "{{#label}} must be greater than {{#limit}}"
+msgstr "Kentän {{#label}} on oltava suurempi kuin {{#limit}}"
+
+# Label: number.infinity
+#: number.infinity
+msgid "{{#label}} cannot be infinity"
+msgstr "Kenttä {{#label}} ei voi olla ääretön"
+
+# Label: number.integer
+#: number.integer
+msgid "{{#label}} must be an integer"
+msgstr "Kentän {{#label}} on oltava kokonaisluku"
+
+# Label: number.less
+#: number.less
+msgid "{{#label}} must be less than {{#limit}}"
+msgstr "Kentän {{#label}} on oltava pienempi kuin {{#limit}}"
+
+# Label: number.max
+#: number.max
+msgid "{{#label}} must be less than or equal to {{#limit}}"
+msgstr "Kentän {{#label}} on oltava enintään {{#limit}}"
+
+# Label: number.min
+#: number.min
+msgid "{{#label}} must be greater than or equal to {{#limit}}"
+msgstr "Kentän {{#label}} on oltava vähintään {{#limit}}"
+
+# Label: number.multiple
+#: number.multiple
+msgid "{{#label}} must be a multiple of {{#multiple}}"
+msgstr "Kentän {{#label}} on oltava luvun {{#multiple}} monikerta"
+
+# Label: number.negative
+#: number.negative
+msgid "{{#label}} must be a negative number"
+msgstr "Kentän {{#label}} on oltava negatiivinen luku"
+
+# Label: number.port
+#: number.port
+msgid "{{#label}} must be a valid port"
+msgstr "Kentän {{#label}} on oltava kelvollinen porttinumero"
+
+# Label: number.positive
+#: number.positive
+msgid "{{#label}} must be a positive number"
+msgstr "Kentän {{#label}} on oltava positiivinen luku"
+
+# Label: number.precision
+#: number.precision
+msgid "{{#label}} must have no more than {{#limit}} decimal places"
+msgstr "Kentän {{#label}} desimaalien määrä saa olla enintään {{#limit}}"
+
+# Label: number.unsafe
+#: number.unsafe
+msgid "{{#label}} must be a safe number"
+msgstr "Kentän {{#label}} on oltava JavaScriptissä tarkasti esitettävä luku"
+
+# Label: string.alphanum
+#: string.alphanum
+msgid "{{#label}} must only contain alpha-numeric characters"
+msgstr "Kenttä {{#label}} saa sisältää vain kirjaimia ja numeroita"
+
+# Label: string.base
+#: string.base
+msgid "{{#label}} must be a string"
+msgstr "Kentän {{#label}} on oltava merkkijono"
+
+# Label: string.base64
+#: string.base64
+msgid "{{#label}} must be a valid base64 string"
+msgstr "Kentän {{#label}} on oltava kelvollinen Base64-merkkijono"
+
+# Label: string.creditCard
+#: string.creditCard
+msgid "{{#label}} must be a credit card"
+msgstr "Kentän {{#label}} on oltava kelvollinen luottokortin numero"
+
+# Label: string.dataUri
+#: string.dataUri
+msgid "{{#label}} must be a valid dataUri string"
+msgstr "Kentän {{#label}} on oltava kelvollinen data-URI-merkkijono"
+
+# Label: string.domain
+#: string.domain
+msgid "{{#label}} must contain a valid domain name"
+msgstr "Kentän {{#label}} on sisällettävä kelvollinen verkkotunnus"
+
+# Label: string.email
+#: string.email
+msgid "{{#label}} must be a valid email"
+msgstr "Kentän {{#label}} on oltava kelvollinen sähköpostiosoite"
+
+# Label: string.empty
+#: string.empty
+msgid "{{#label}} is not allowed to be empty"
+msgstr "Kenttä {{#label}} ei saa olla tyhjä"
+
+# Label: string.guid
+#: string.guid
+msgid "{{#label}} must be a valid GUID"
+msgstr "Kentän {{#label}} on oltava kelvollinen GUID"
+
+# Label: string.hex
+#: string.hex
+msgid "{{#label}} must only contain hexadecimal characters"
+msgstr "Kenttä {{#label}} saa sisältää vain heksadesimaalimerkkejä"
+
+# Label: string.hexAlign
+#: string.hexAlign
+msgid "{{#label}} hex decoded representation must be byte aligned"
+msgstr ""
+"Kentän {{#label}} heksadesimaalimerkkien määrän on oltava parillinen, jotta "
+"purettu arvo muodostuu kokonaisista tavuista"
+
+# Label: string.hostname
+#: string.hostname
+msgid "{{#label}} must be a valid hostname"
+msgstr "Kentän {{#label}} on oltava kelvollinen isäntänimi"
+
+# Label: string.ip
+#: string.ip
+msgid "{{#label}} must be a valid ip address with a {{#cidr}} CIDR"
+msgstr ""
+"Kentän {{#label}} on oltava kelvollinen IP-osoite (CIDR: {{if(#cidr == "
+"\"required\", \"pakollinen\", if(#cidr == \"optional\", \"valinnainen\", "
+"if(#cidr == \"forbidden\", \"kielletty\", #cidr)))}})"
+
+# Label: string.ipVersion
+#: string.ipVersion
+msgid ""
+"{{#label}} must be a valid ip address of one of the following versions "
+"{{#version}} with a {{#cidr}} CIDR"
+msgstr ""
+"Kentän {{#label}} on oltava kelvollinen IP-osoite jostakin seuraavista "
+"versioista: {{#version}} (CIDR: {{if(#cidr == \"required\", \"pakollinen\", "
+"if(#cidr == \"optional\", \"valinnainen\", if(#cidr == \"forbidden\", "
+"\"kielletty\", #cidr)))}})"
+
+# Label: string.isoDate
+#: string.isoDate
+msgid "{{#label}} must be in iso format"
+msgstr "Kentän {{#label}} on oltava ISO 8601 -muodossa"
+
+# Label: string.isoDuration
+#: string.isoDuration
+msgid "{{#label}} must be a valid ISO 8601 duration"
+msgstr "Kentän {{#label}} on oltava kelvollinen ISO 8601 -kesto"
+
+# Label: string.length
+#: string.length
+msgid "{{#label}} length must be {{#limit}} characters long"
+msgstr "Kentän {{#label}} merkkimäärän on oltava {{#limit}}"
+
+# Label: string.lowercase
+#: string.lowercase
+msgid "{{#label}} must only contain lowercase characters"
+msgstr "Kentän {{#label}} kirjainten on oltava pieniä"
+
+# Label: string.max
+#: string.max
+msgid "{{#label}} length must be less than or equal to {{#limit}} characters long"
+msgstr "Kentän {{#label}} merkkimäärä saa olla enintään {{#limit}}"
+
+# Label: string.min
+#: string.min
+msgid "{{#label}} length must be at least {{#limit}} characters long"
+msgstr "Kentän {{#label}} merkkimäärän on oltava vähintään {{#limit}}"
+
+# Label: string.normalize
+#: string.normalize
+msgid "{{#label}} must be unicode normalized in the {{#form}} form"
+msgstr "Kentän {{#label}} on oltava Unicode-normalisoitu muotoon {{#form}}"
+
+# Label: string.token
+#: string.token
+msgid "{{#label}} must only contain alpha-numeric and underscore characters"
+msgstr "Kenttä {{#label}} saa sisältää vain kirjaimia, numeroita ja alaviivoja"
+
+# Label: string.pattern.base
+#: string.pattern.base
+msgid "{{#label}} with value {:[.]} fails to match the required pattern: {{#regex}}"
+msgstr "Kentän {{#label}} arvo {:[.]} ei vastaa vaadittua mallia: {{#regex}}"
+
+# Label: string.pattern.name
+#: string.pattern.name
+msgid "{{#label}} with value {:[.]} fails to match the {{#name}} pattern"
+msgstr "Kentän {{#label}} arvo {:[.]} ei vastaa mallia {{#name}}"
+
+# Label: string.pattern.invert.base
+#: string.pattern.invert.base
+msgid "{{#label}} with value {:[.]} matches the inverted pattern: {{#regex}}"
+msgstr "Kentän {{#label}} arvo {:[.]} vastaa kiellettyä mallia: {{#regex}}"
+
+# Label: string.pattern.invert.name
+#: string.pattern.invert.name
+msgid "{{#label}} with value {:[.]} matches the inverted {{#name}} pattern"
+msgstr "Kentän {{#label}} arvo {:[.]} vastaa kiellettyä mallia {{#name}}"
+
+# Label: string.trim
+#: string.trim
+msgid "{{#label}} must not have leading or trailing whitespace"
+msgstr "Kentän {{#label}} arvon alussa tai lopussa ei saa olla tyhjämerkkejä"
+
+# Label: string.uri
+#: string.uri
+msgid "{{#label}} must be a valid uri"
+msgstr "Kentän {{#label}} on oltava kelvollinen URI"
+
+# Label: string.uriCustomScheme
+#: string.uriCustomScheme
+msgid ""
+"{{#label}} must be a valid uri with a scheme matching the {{#scheme}} "
+"pattern"
+msgstr ""
+"Kentän {{#label}} on oltava kelvollinen URI, jonka skeema vastaa mallia "
+"{{#scheme}}"
+
+# Label: string.uriRelativeOnly
+#: string.uriRelativeOnly
+msgid "{{#label}} must be a valid relative uri"
+msgstr "Kentän {{#label}} on oltava kelvollinen suhteellinen URI"
+
+# Label: string.uppercase
+#: string.uppercase
+msgid "{{#label}} must only contain uppercase characters"
+msgstr "Kentän {{#label}} kirjainten on oltava isoja"
+
+# Label: symbol.base
+#: symbol.base
+msgid "{{#label}} must be a symbol"
+msgstr "Kentän {{#label}} on oltava Symbol-tyyppinen arvo"
+
+# Label: symbol.map
+#: symbol.map
+msgid "{{#label}} must be one of {{#map}}"
+msgstr "Kentän {{#label}} on oltava jokin seuraavista: {{#map}}"
+
+# Label: binary.base
+#: binary.base
+msgid "{{#label}} must be a buffer or a string"
+msgstr "Kentän {{#label}} on oltava puskuri tai merkkijono"
+
+# Label: binary.length
+#: binary.length
+msgid "{{#label}} must be {{#limit}} bytes"
+msgstr "Kentän {{#label}} tavumäärän on oltava {{#limit}}"
+
+# Label: binary.max
+#: binary.max
+msgid "{{#label}} must be less than or equal to {{#limit}} bytes"
+msgstr "Kentän {{#label}} tavumäärä saa olla enintään {{#limit}}"
+
+# Label: binary.min
+#: binary.min
+msgid "{{#label}} must be at least {{#limit}} bytes"
+msgstr "Kentän {{#label}} tavumäärän on oltava vähintään {{#limit}}"

@@ -2,4 +2,6 @@
 
 Joi error message translations for EmailEngine.
 
-These are mostly machine translated strings.
+Languages: English, Estonian, German, French, Japanese, Polish, Dutch, Swedish, Spanish, Italian, Turkish, Finnish, Latvian and Lithuanian.
+
+These are mostly machine translated strings, reviewed with Codex (`npm run review:translations`).

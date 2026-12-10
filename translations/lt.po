@@ -1,0 +1,643 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: lt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.2\n"
+
+# Label: any.custom
+#: any.custom
+msgid "{{#label}} failed custom validation because {{#error.message}}"
+msgstr "Laukas {{#label}} neišlaikė pasirinktinio patikrinimo: {{#error.message}}"
+
+# Label: any.default
+#: any.default
+msgid "{{#label}} threw an error when running default method"
+msgstr "Lauko {{#label}} numatytosios reikšmės metodas sukėlė klaidą"
+
+# Label: any.failover
+#: any.failover
+msgid "{{#label}} threw an error when running failover method"
+msgstr "Lauko {{#label}} atsarginės reikšmės metodas sukėlė klaidą"
+
+# Label: any.invalid
+#: any.invalid
+msgid "{{#label}} contains an invalid value"
+msgstr "Laukas {{#label}} turi netinkamą reikšmę"
+
+# Label: any.only
+#: any.only
+msgid "{{#label}} must be {if(#valids.length == 1, \"\", \"one of \")}{{#valids}}"
+msgstr ""
+"Laukas {{#label}} turi būti {if(#valids.length == 1, \"\", \"vienas iš šių: "
+"\")}{{#valids}}"
+
+# Label: any.ref
+#: any.ref
+msgid "{{#label}} {{#arg}} references {{:#ref}} which {{#reason}}"
+msgstr "Lauko {{#label}} argumentas {{#arg}} nurodo netinkamą reikšmę {{:#ref}}: {{#reason}}"
+
+# Label: any.required
+#: any.required
+msgid "{{#label}} is required"
+msgstr "Laukas {{#label}} yra privalomas"
+
+# Label: any.unknown, object.unknown
+#: any.unknown object.unknown
+msgid "{{#label}} is not allowed"
+msgstr "Laukas {{#label}} neleidžiamas"
+
+# Label: alternatives.all
+#: alternatives.all
+msgid "{{#label}} does not match all of the required types"
+msgstr "Laukas {{#label}} neatitinka visų reikalaujamų tipų"
+
+# Label: alternatives.any, alternatives.match, array.includes
+#: alternatives.any alternatives.match array.includes
+msgid "{{#label}} does not match any of the allowed types"
+msgstr "Laukas {{#label}} neatitinka nė vieno leidžiamo tipo"
+
+# Label: alternatives.one
+#: alternatives.one
+msgid "{{#label}} matches more than one allowed type"
+msgstr "Laukas {{#label}} atitinka daugiau nei vieną leidžiamą tipą"
+
+# Label: alternatives.types
+#: alternatives.types
+msgid "{{#label}} must be one of {{#types}}"
+msgstr "Laukas {{#label}} turi būti vieno iš šių tipų: {{#types}}"
+
+# Label: array.base
+#: array.base
+msgid "{{#label}} must be an array"
+msgstr "Laukas {{#label}} turi būti masyvas"
+
+# Label: array.excludes
+#: array.excludes
+msgid "{{#label}} contains an excluded value"
+msgstr "Lauke {{#label}} yra draudžiama reikšmė"
+
+# Label: array.hasKnown
+#: array.hasKnown
+msgid ""
+"{{#label}} does not contain at least one required match for type "
+"{:#patternLabel}"
+msgstr "Lauke {{#label}} nėra nė vieno elemento, atitinkančio schemą {:#patternLabel}"
+
+# Label: array.hasUnknown
+#: array.hasUnknown
+msgid "{{#label}} does not contain at least one required match"
+msgstr "Lauke {{#label}} nėra nė vieno reikalavimus atitinkančio elemento"
+
+# Label: array.includesRequiredBoth
+#: array.includesRequiredBoth
+msgid ""
+"{{#label}} does not contain {{#knownMisses}} and {{#unknownMisses}} other "
+"required value(s)"
+msgstr ""
+"Lauke {{#label}} trūksta {{#knownMisses}} ir kitų reikalaujamų reikšmių "
+"(kiekis: {{#unknownMisses}})"
+
+# Label: array.includesRequiredKnowns
+#: array.includesRequiredKnowns
+msgid "{{#label}} does not contain {{#knownMisses}}"
+msgstr "Lauke {{#label}} trūksta {{#knownMisses}}"
+
+# Label: array.includesRequiredUnknowns
+#: array.includesRequiredUnknowns
+msgid "{{#label}} does not contain {{#unknownMisses}} required value(s)"
+msgstr "Lauke {{#label}} trūksta reikalaujamų reikšmių (kiekis: {{#unknownMisses}})"
+
+# Label: array.length
+#: array.length
+msgid "{{#label}} must contain {{#limit}} items"
+msgstr "Lauko {{#label}} elementų skaičius turi būti {{#limit}}"
+
+# Label: array.max
+#: array.max
+msgid "{{#label}} must contain less than or equal to {{#limit}} items"
+msgstr "Lauko {{#label}} elementų skaičius negali viršyti {{#limit}}"
+
+# Label: array.min
+#: array.min
+msgid "{{#label}} must contain at least {{#limit}} items"
+msgstr "Lauko {{#label}} elementų skaičius turi būti ne mažesnis nei {{#limit}}"
+
+# Label: array.orderedLength
+#: array.orderedLength
+msgid "{{#label}} must contain at most {{#limit}} items"
+msgstr "Lauko {{#label}} elementų skaičius negali viršyti {{#limit}}"
+
+# Label: array.sort
+#: array.sort
+msgid "{{#label}} must be sorted in {#order} order by {{#by}}"
+msgstr ""
+"Laukas {{#label}} turi būti surikiuotas {if(#order == \"ascending\", "
+"\"didėjimo\", if(#order == \"descending\", \"mažėjimo\", #order))} tvarka "
+"(rikiavimo pagrindas: {{#by}})"
+
+# Label: array.sort.mismatching
+#: array.sort.mismatching
+msgid "{{#label}} cannot be sorted due to mismatching types"
+msgstr "Lauko {{#label}} negalima surikiuoti, nes jo elementų tipai nesuderinami"
+
+# Label: array.sort.unsupported
+#: array.sort.unsupported
+msgid "{{#label}} cannot be sorted due to unsupported type {#type}"
+msgstr "Lauko {{#label}} negalima surikiuoti, nes tipas {#type} nepalaikomas"
+
+# Label: array.sparse
+#: array.sparse
+msgid "{{#label}} must not be a sparse array item"
+msgstr "Laukas {{#label}} negali būti masyvo elementas su reikšme undefined"
+
+# Label: array.unique
+#: array.unique
+msgid "{{#label}} contains a duplicate value"
+msgstr "Lauke {{#label}} yra pasikartojanti reikšmė"
+
+# Label: boolean.base
+#: boolean.base
+msgid "{{#label}} must be a boolean"
+msgstr "Laukas {{#label}} turi būti loginė reikšmė"
+
+# Label: date.base
+#: date.base
+msgid "{{#label}} must be a valid date"
+msgstr "Laukas {{#label}} turi būti tinkama data"
+
+# Label: date.format
+#: date.format
+msgid "{{#label}} must be in {msg(\"date.format.\" + #format) || #format} format"
+msgstr ""
+"Laukas {{#label}} turi būti šio formato: {msg(\"date.format.\" + #format) "
+"|| #format}"
+
+# Label: date.greater
+#: date.greater
+msgid "{{#label}} must be greater than {{:#limit}}"
+msgstr "Laukas {{#label}} turi būti vėlesnis nei {{:#limit}}"
+
+# Label: date.less
+#: date.less
+msgid "{{#label}} must be less than {{:#limit}}"
+msgstr "Laukas {{#label}} turi būti ankstesnis nei {{:#limit}}"
+
+# Label: date.max
+#: date.max
+msgid "{{#label}} must be less than or equal to {{:#limit}}"
+msgstr "Laukas {{#label}} negali būti vėlesnis nei {{:#limit}}"
+
+# Label: date.min
+#: date.min
+msgid "{{#label}} must be greater than or equal to {{:#limit}}"
+msgstr "Laukas {{#label}} negali būti ankstesnis nei {{:#limit}}"
+
+# Label: date.format.iso
+#: date.format.iso
+msgid "ISO 8601 date"
+msgstr "ISO 8601 data"
+
+# Label: date.format.javascript
+#: date.format.javascript
+msgid "timestamp or number of milliseconds"
+msgstr "laiko žyma arba milisekundžių skaičius"
+
+# Label: date.format.unix
+#: date.format.unix
+msgid "timestamp or number of seconds"
+msgstr "laiko žyma arba sekundžių skaičius"
+
+# Label: object.and
+#: object.and
+msgid ""
+"{{#label}} contains {{#presentWithLabels}} without its required peers "
+"{{#missingWithLabels}}"
+msgstr ""
+"Lauke {{#label}} yra raktai {{#presentWithLabels}}, bet trūksta su jais "
+"privalomų raktų {{#missingWithLabels}}"
+
+# Label: object.assert
+#: object.assert
+msgid ""
+"{{#label}} is invalid because {if(#subject.key, `\"` + #subject.key + `\" "
+"failed to ` + (#message || \"pass the assertion test\"), #message || \"the "
+"assertion failed\")}"
+msgstr ""
+"Laukas {{#label}} netinkamas, nes {if(#subject.key, `\"` + #subject.key + "
+"`\" neišlaikė patikrinimo: ` + (#message || \"sąlyga neįvykdyta\"), "
+"#message || \"sąlyga neįvykdyta\")}"
+
+# Label: object.base
+#: object.base
+msgid "{{#label}} must be of type {{#type}}"
+msgstr "Laukas {{#label}} turi būti tipo {{#type}}"
+
+# Label: object.instance
+#: object.instance
+msgid "{{#label}} must be an instance of {{:#type}}"
+msgstr "Laukas {{#label}} turi būti klasės {{:#type}} egzempliorius"
+
+# Label: object.length
+#: object.length
+msgid "{{#label}} must have {{#limit}} key{if(#limit == 1, \"\", \"s\")}"
+msgstr "Lauko {{#label}} raktų skaičius turi būti {{#limit}}"
+
+# Label: object.max
+#: object.max
+msgid ""
+"{{#label}} must have less than or equal to {{#limit}} key{if(#limit == 1, "
+"\"\", \"s\")}"
+msgstr "Lauko {{#label}} raktų skaičius negali viršyti {{#limit}}"
+
+# Label: object.min
+#: object.min
+msgid "{{#label}} must have at least {{#limit}} key{if(#limit == 1, \"\", \"s\")}"
+msgstr "Lauko {{#label}} raktų skaičius turi būti ne mažesnis nei {{#limit}}"
+
+# Label: object.missing
+#: object.missing
+msgid "{{#label}} must contain at least one of {{#peersWithLabels}}"
+msgstr "Lauke {{#label}} turi būti bent vienas iš šių raktų: {{#peersWithLabels}}"
+
+# Label: object.nand
+#: object.nand
+msgid "{{:#mainWithLabel}} must not exist simultaneously with {{#peersWithLabels}}"
+msgstr ""
+"Raktas {{:#mainWithLabel}} negali būti kartu su visais šiais raktais: "
+"{{#peersWithLabels}}"
+
+# Label: object.oxor
+#: object.oxor
+msgid ""
+"{{#label}} contains a conflict between optional exclusive peers "
+"{{#peersWithLabels}}"
+msgstr "Lauke {{#label}} gali būti ne daugiau kaip vienas iš šių neprivalomų raktų: {{#peersWithLabels}}"
+
+# Label: object.pattern.match
+#: object.pattern.match
+msgid "{{#label}} keys failed to match pattern requirements"
+msgstr "Lauko {{#label}} raktai neatitinka šablono reikalavimų"
+
+# Label: object.refType
+#: object.refType
+msgid "{{#label}} must be a Joi reference"
+msgstr "Laukas {{#label}} turi būti Joi nuoroda"
+
+# Label: object.regex
+#: object.regex
+msgid "{{#label}} must be a RegExp object"
+msgstr "Laukas {{#label}} turi būti RegExp objektas"
+
+# Label: object.rename.multiple
+#: object.rename.multiple
+msgid ""
+"{{#label}} cannot rename {{:#from}} because multiple renames are disabled "
+"and another key was already renamed to {{:#to}}"
+msgstr "Lauke {{#label}} negalima pervardyti rakto {{:#from}} į {{:#to}}: šis vardas jau suteiktas kitam raktui, o keliems raktams suteikti tą patį vardą neleidžiama"
+
+# Label: object.rename.override
+#: object.rename.override
+msgid ""
+"{{#label}} cannot rename {{:#from}} because override is disabled and target "
+"{{:#to}} exists"
+msgstr ""
+"Lauke {{#label}} negalima pervardyti rakto {{:#from}}, nes perrašymas "
+"uždraustas ir paskirties raktas {{:#to}} jau egzistuoja"
+
+# Label: object.rename.proto
+#: object.rename.proto
+msgid ""
+"{{#label}} cannot rename {{:#from}} because target {{:#to}} is a reserved "
+"key"
+msgstr ""
+"Lauke {{#label}} negalima pervardyti rakto {{:#from}}, nes paskirties "
+"raktas {{:#to}} yra rezervuotas"
+
+# Label: object.schema
+#: object.schema
+msgid "{{#label}} must be a Joi schema of {{#type}} type"
+msgstr "Laukas {{#label}} turi būti tipo {{#type}} Joi schema"
+
+# Label: object.with
+#: object.with
+msgid "{{:#mainWithLabel}} missing required peer {{:#peerWithLabel}}"
+msgstr ""
+"Raktui {{:#mainWithLabel}} trūksta privalomo kartu naudojamo rakto "
+"{{:#peerWithLabel}}"
+
+# Label: object.without
+#: object.without
+msgid "{{:#mainWithLabel}} conflict with forbidden peer {{:#peerWithLabel}}"
+msgstr "Raktas {{:#mainWithLabel}} negali būti kartu su raktu {{:#peerWithLabel}}"
+
+# Label: object.xor
+#: object.xor
+msgid "{{#label}} contains a conflict between exclusive peers {{#peersWithLabels}}"
+msgstr "Lauke {{#label}} turi būti tik vienas iš šių raktų: {{#peersWithLabels}}"
+
+# Label: function.arity
+#: function.arity
+msgid "{{#label}} must have an arity of {{#n}}"
+msgstr "Lauko {{#label}} parametrų skaičius turi būti {{#n}}"
+
+# Label: function.class
+#: function.class
+msgid "{{#label}} must be a class"
+msgstr "Laukas {{#label}} turi būti klasė"
+
+# Label: function.maxArity
+#: function.maxArity
+msgid "{{#label}} must have an arity lesser or equal to {{#n}}"
+msgstr "Lauko {{#label}} parametrų skaičius negali viršyti {{#n}}"
+
+# Label: function.minArity
+#: function.minArity
+msgid "{{#label}} must have an arity greater or equal to {{#n}}"
+msgstr "Lauko {{#label}} parametrų skaičius turi būti ne mažesnis nei {{#n}}"
+
+# Label: link.depth
+#: link.depth
+msgid "{{#label}} exceeds maximum recursion depth supported by the runtime"
+msgstr ""
+"Laukas {{#label}} viršija vykdymo aplinkos palaikomą didžiausią rekursijos "
+"gylį"
+
+# Label: link.maxRecursion
+#: link.maxRecursion
+msgid "{{#label}} exceeds maximum recursion depth of {{#limit}}"
+msgstr "Laukas {{#label}} viršija didžiausią leistiną rekursijos gylį ({{#limit}})"
+
+# Label: number.base
+#: number.base
+msgid "{{#label}} must be a number"
+msgstr "Laukas {{#label}} turi būti skaičius"
+
+# Label: number.greater
+#: number.greater
+msgid "{{#label}} must be greater than {{#limit}}"
+msgstr "Laukas {{#label}} turi būti didesnis nei {{#limit}}"
+
+# Label: number.infinity
+#: number.infinity
+msgid "{{#label}} cannot be infinity"
+msgstr "Laukas {{#label}} negali būti begalybė"
+
+# Label: number.integer
+#: number.integer
+msgid "{{#label}} must be an integer"
+msgstr "Laukas {{#label}} turi būti sveikasis skaičius"
+
+# Label: number.less
+#: number.less
+msgid "{{#label}} must be less than {{#limit}}"
+msgstr "Laukas {{#label}} turi būti mažesnis nei {{#limit}}"
+
+# Label: number.max
+#: number.max
+msgid "{{#label}} must be less than or equal to {{#limit}}"
+msgstr "Laukas {{#label}} negali būti didesnis nei {{#limit}}"
+
+# Label: number.min
+#: number.min
+msgid "{{#label}} must be greater than or equal to {{#limit}}"
+msgstr "Laukas {{#label}} negali būti mažesnis nei {{#limit}}"
+
+# Label: number.multiple
+#: number.multiple
+msgid "{{#label}} must be a multiple of {{#multiple}}"
+msgstr "Laukas {{#label}} turi būti skaičiaus {{#multiple}} kartotinis"
+
+# Label: number.negative
+#: number.negative
+msgid "{{#label}} must be a negative number"
+msgstr "Laukas {{#label}} turi būti neigiamas skaičius"
+
+# Label: number.port
+#: number.port
+msgid "{{#label}} must be a valid port"
+msgstr "Laukas {{#label}} turi būti tinkamas prievado numeris"
+
+# Label: number.positive
+#: number.positive
+msgid "{{#label}} must be a positive number"
+msgstr "Laukas {{#label}} turi būti teigiamas skaičius"
+
+# Label: number.precision
+#: number.precision
+msgid "{{#label}} must have no more than {{#limit}} decimal places"
+msgstr "Lauko {{#label}} skaitmenų po kablelio skaičius negali viršyti {{#limit}}"
+
+# Label: number.unsafe
+#: number.unsafe
+msgid "{{#label}} must be a safe number"
+msgstr "Laukas {{#label}} turi būti saugus JavaScript skaičius"
+
+# Label: string.alphanum
+#: string.alphanum
+msgid "{{#label}} must only contain alpha-numeric characters"
+msgstr "Lauke {{#label}} gali būti tik lotyniškos raidės (a-z, A-Z) ir skaitmenys (0-9)"
+
+# Label: string.base
+#: string.base
+msgid "{{#label}} must be a string"
+msgstr "Laukas {{#label}} turi būti eilutė"
+
+# Label: string.base64
+#: string.base64
+msgid "{{#label}} must be a valid base64 string"
+msgstr "Laukas {{#label}} turi būti tinkama Base64 eilutė"
+
+# Label: string.creditCard
+#: string.creditCard
+msgid "{{#label}} must be a credit card"
+msgstr "Laukas {{#label}} turi būti tinkamas kredito kortelės numeris"
+
+# Label: string.dataUri
+#: string.dataUri
+msgid "{{#label}} must be a valid dataUri string"
+msgstr "Laukas {{#label}} turi būti tinkamas duomenų URI"
+
+# Label: string.domain
+#: string.domain
+msgid "{{#label}} must contain a valid domain name"
+msgstr "Lauke {{#label}} turi būti tinkamas domeno vardas"
+
+# Label: string.email
+#: string.email
+msgid "{{#label}} must be a valid email"
+msgstr "Laukas {{#label}} turi būti tinkamas el. pašto adresas"
+
+# Label: string.empty
+#: string.empty
+msgid "{{#label}} is not allowed to be empty"
+msgstr "Laukas {{#label}} negali būti tuščias"
+
+# Label: string.guid
+#: string.guid
+msgid "{{#label}} must be a valid GUID"
+msgstr "Laukas {{#label}} turi būti tinkamas GUID"
+
+# Label: string.hex
+#: string.hex
+msgid "{{#label}} must only contain hexadecimal characters"
+msgstr "Lauke {{#label}} gali būti tik šešioliktainiai simboliai"
+
+# Label: string.hexAlign
+#: string.hexAlign
+msgid "{{#label}} hex decoded representation must be byte aligned"
+msgstr ""
+"Lauke {{#label}} turi būti lyginis šešioliktainių simbolių skaičius, kad "
+"iškoduota reikšmė susidėtų iš sveikų baitų"
+
+# Label: string.hostname
+#: string.hostname
+msgid "{{#label}} must be a valid hostname"
+msgstr "Laukas {{#label}} turi būti tinkamas pagrindinio kompiuterio vardas"
+
+# Label: string.ip
+#: string.ip
+msgid "{{#label}} must be a valid ip address with a {{#cidr}} CIDR"
+msgstr ""
+"Laukas {{#label}} turi būti tinkamas IP adresas (CIDR: {{if(#cidr == "
+"\"required\", \"privalomas\", if(#cidr == \"optional\", \"neprivalomas\", "
+"if(#cidr == \"forbidden\", \"draudžiamas\", #cidr)))}})"
+
+# Label: string.ipVersion
+#: string.ipVersion
+msgid ""
+"{{#label}} must be a valid ip address of one of the following versions "
+"{{#version}} with a {{#cidr}} CIDR"
+msgstr ""
+"Laukas {{#label}} turi būti tinkamas vienos iš šių versijų IP adresas: "
+"{{#version}} (CIDR: {{if(#cidr == \"required\", \"privalomas\", if(#cidr == "
+"\"optional\", \"neprivalomas\", if(#cidr == \"forbidden\", \"draudžiamas\", "
+"#cidr)))}})"
+
+# Label: string.isoDate
+#: string.isoDate
+msgid "{{#label}} must be in iso format"
+msgstr "Laukas {{#label}} turi būti ISO 8601 formato"
+
+# Label: string.isoDuration
+#: string.isoDuration
+msgid "{{#label}} must be a valid ISO 8601 duration"
+msgstr "Laukas {{#label}} turi būti tinkama ISO 8601 trukmė"
+
+# Label: string.length
+#: string.length
+msgid "{{#label}} length must be {{#limit}} characters long"
+msgstr "Lauko {{#label}} simbolių skaičius turi būti {{#limit}}"
+
+# Label: string.lowercase
+#: string.lowercase
+msgid "{{#label}} must only contain lowercase characters"
+msgstr "Lauko {{#label}} raidės turi būti mažosios"
+
+# Label: string.max
+#: string.max
+msgid "{{#label}} length must be less than or equal to {{#limit}} characters long"
+msgstr "Lauko {{#label}} simbolių skaičius negali viršyti {{#limit}}"
+
+# Label: string.min
+#: string.min
+msgid "{{#label}} length must be at least {{#limit}} characters long"
+msgstr "Lauko {{#label}} simbolių skaičius turi būti ne mažesnis nei {{#limit}}"
+
+# Label: string.normalize
+#: string.normalize
+msgid "{{#label}} must be unicode normalized in the {{#form}} form"
+msgstr ""
+"Laukas {{#label}} turi būti normalizuotas pagal Unicode normalizavimo formą "
+"{{#form}}"
+
+# Label: string.token
+#: string.token
+msgid "{{#label}} must only contain alpha-numeric and underscore characters"
+msgstr "Lauke {{#label}} gali būti tik lotyniškos raidės (a-z, A-Z), skaitmenys (0-9) ir pabraukimo simboliai"
+
+# Label: string.pattern.base
+#: string.pattern.base
+msgid "{{#label}} with value {:[.]} fails to match the required pattern: {{#regex}}"
+msgstr "Lauko {{#label}} reikšmė {:[.]} neatitinka reikalaujamo šablono: {{#regex}}"
+
+# Label: string.pattern.name
+#: string.pattern.name
+msgid "{{#label}} with value {:[.]} fails to match the {{#name}} pattern"
+msgstr "Lauko {{#label}} reikšmė {:[.]} neatitinka šablono {{#name}}"
+
+# Label: string.pattern.invert.base
+#: string.pattern.invert.base
+msgid "{{#label}} with value {:[.]} matches the inverted pattern: {{#regex}}"
+msgstr "Lauko {{#label}} reikšmė {:[.]} atitinka draudžiamą šabloną: {{#regex}}"
+
+# Label: string.pattern.invert.name
+#: string.pattern.invert.name
+msgid "{{#label}} with value {:[.]} matches the inverted {{#name}} pattern"
+msgstr "Lauko {{#label}} reikšmė {:[.]} atitinka draudžiamą šabloną {{#name}}"
+
+# Label: string.trim
+#: string.trim
+msgid "{{#label}} must not have leading or trailing whitespace"
+msgstr "Lauko {{#label}} reikšmės pradžioje ar pabaigoje negali būti tarpų"
+
+# Label: string.uri
+#: string.uri
+msgid "{{#label}} must be a valid uri"
+msgstr "Laukas {{#label}} turi būti tinkamas URI"
+
+# Label: string.uriCustomScheme
+#: string.uriCustomScheme
+msgid ""
+"{{#label}} must be a valid uri with a scheme matching the {{#scheme}} "
+"pattern"
+msgstr ""
+"Laukas {{#label}} turi būti tinkamas URI, kurio schema atitinka šabloną "
+"{{#scheme}}"
+
+# Label: string.uriRelativeOnly
+#: string.uriRelativeOnly
+msgid "{{#label}} must be a valid relative uri"
+msgstr "Laukas {{#label}} turi būti tinkamas santykinis URI"
+
+# Label: string.uppercase
+#: string.uppercase
+msgid "{{#label}} must only contain uppercase characters"
+msgstr "Lauko {{#label}} raidės turi būti didžiosios"
+
+# Label: symbol.base
+#: symbol.base
+msgid "{{#label}} must be a symbol"
+msgstr "Laukas {{#label}} turi būti Symbol tipo reikšmė"
+
+# Label: symbol.map
+#: symbol.map
+msgid "{{#label}} must be one of {{#map}}"
+msgstr "Laukas {{#label}} turi būti vienas iš šių: {{#map}}"
+
+# Label: binary.base
+#: binary.base
+msgid "{{#label}} must be a buffer or a string"
+msgstr "Laukas {{#label}} turi būti buferis arba eilutė"
+
+# Label: binary.length
+#: binary.length
+msgid "{{#label}} must be {{#limit}} bytes"
+msgstr "Lauko {{#label}} baitų skaičius turi būti {{#limit}}"
+
+# Label: binary.max
+#: binary.max
+msgid "{{#label}} must be less than or equal to {{#limit}} bytes"
+msgstr "Lauko {{#label}} baitų skaičius negali viršyti {{#limit}}"
+
+# Label: binary.min
+#: binary.min
+msgid "{{#label}} must be at least {{#limit}} bytes"
+msgstr "Lauko {{#label}} baitų skaičius turi būti ne mažesnis nei {{#limit}}"
