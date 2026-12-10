@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.5.0](https://github.com/postalsys/joi-messages/compare/v1.4.1...v1.5.0) (2026-12-10)
+
+
+### Features
+
+* add Finnish, Latvian and Lithuanian translations ([ee96a52](https://github.com/postalsys/joi-messages/commit/ee96a52e4f1285f95b9a6902e18f3e0180c70e72))
+
+
+### Bug Fixes
+
+* improve the translations after a Codex review ([c50cfea](https://github.com/postalsys/joi-messages/commit/c50cfea15988fb166e43249c62d88f363707e748))
+
 ## [1.4.1](https://github.com/postalsys/joi-messages/compare/v1.4.0...v1.4.1) (2026-10-19)
 
 
