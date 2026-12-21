@@ -61,10 +61,10 @@ test('locale codes are reduced to their language part', async () => {
 
 // The generated message map. 1.4.0 pinned it to the result of parsing translations/*.po at runtime,
 // from before the parsing moved into the build, and it was re-recorded after the translation
-// review and the Finnish, Latvian and Lithuanian catalogs. A change to translations/ (or to the
-// generator in scripts/build.js) changes the hash: check that the difference is the intended one,
-// then record the new value here.
-const MESSAGES_SHA256 = '387738c5a95de1afb5913f8e1d9082894a598cff8389a9bbaa8df8c031ebc108';
+// review and each catalog added since (Finnish, Latvian, Lithuanian, Ukrainian, Russian). A change
+// to translations/ (or to the generator in scripts/build.js) changes the hash: check that the
+// difference is the intended one, then record the new value here.
+const MESSAGES_SHA256 = '1b242614d6f72089bf3729cdb497a5b138d4a867cda9d0abccf1c772ea737bd4';
 
 test('the generated messages are the ones the runtime parser produced', async () => {
     const hash = crypto

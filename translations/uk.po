@@ -1,0 +1,653 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+# Label: any.custom
+#: any.custom
+msgid "{{#label}} failed custom validation because {{#error.message}}"
+msgstr "Поле {{#label}} не пройшло користувацьку перевірку: {{#error.message}}"
+
+# Label: any.default
+#: any.default
+msgid "{{#label}} threw an error when running default method"
+msgstr ""
+"Під час виконання методу, що задає значення за замовчуванням для поля "
+"{{#label}}, сталася помилка"
+
+# Label: any.failover
+#: any.failover
+msgid "{{#label}} threw an error when running failover method"
+msgstr ""
+"Під час виконання резервного методу (failover) для поля {{#label}} сталася "
+"помилка"
+
+# Label: any.invalid
+#: any.invalid
+msgid "{{#label}} contains an invalid value"
+msgstr "Поле {{#label}} містить неприпустиме значення"
+
+# Label: any.only
+#: any.only
+msgid "{{#label}} must be {if(#valids.length == 1, \"\", \"one of \")}{{#valids}}"
+msgstr ""
+"Поле {{#label}} {if(#valids.length == 1, \"має дорівнювати \", \"має бути "
+"одним зі значень \")}{{#valids}}"
+
+# Label: any.ref
+#: any.ref
+msgid "{{#label}} {{#arg}} references {{:#ref}} which {{#reason}}"
+msgstr "Поле {{#label}}: аргумент {{#arg}} посилається на {{:#ref}}; {{#reason}}"
+
+# Label: any.required
+#: any.required
+msgid "{{#label}} is required"
+msgstr "Поле {{#label}} є обов'язковим"
+
+# Label: any.unknown, object.unknown
+#: any.unknown object.unknown
+msgid "{{#label}} is not allowed"
+msgstr "Поле {{#label}} не дозволено"
+
+# Label: alternatives.all
+#: alternatives.all
+msgid "{{#label}} does not match all of the required types"
+msgstr "Поле {{#label}} не відповідає всім обов'язковим типам"
+
+# Label: alternatives.any, alternatives.match, array.includes
+#: alternatives.any alternatives.match array.includes
+msgid "{{#label}} does not match any of the allowed types"
+msgstr "Поле {{#label}} не відповідає жодному з дозволених типів"
+
+# Label: alternatives.one
+#: alternatives.one
+msgid "{{#label}} matches more than one allowed type"
+msgstr "Поле {{#label}} відповідає більш ніж одному дозволеному типу"
+
+# Label: alternatives.types
+#: alternatives.types
+msgid "{{#label}} must be one of {{#types}}"
+msgstr "Поле {{#label}} має належати до одного з таких типів: {{#types}}"
+
+# Label: array.base
+#: array.base
+msgid "{{#label}} must be an array"
+msgstr "Поле {{#label}} має бути масивом"
+
+# Label: array.excludes
+#: array.excludes
+msgid "{{#label}} contains an excluded value"
+msgstr "Поле {{#label}} містить виключене значення"
+
+# Label: array.hasKnown
+#: array.hasKnown
+msgid ""
+"{{#label}} does not contain at least one required match for type "
+"{:#patternLabel}"
+msgstr ""
+"Поле {{#label}} не містить жодного елемента, що відповідає схемі "
+"{:#patternLabel}"
+
+# Label: array.hasUnknown
+#: array.hasUnknown
+msgid "{{#label}} does not contain at least one required match"
+msgstr "Поле {{#label}} не містить жодного елемента, що відповідає вимогам"
+
+# Label: array.includesRequiredBoth
+#: array.includesRequiredBoth
+msgid ""
+"{{#label}} does not contain {{#knownMisses}} and {{#unknownMisses}} other "
+"required value(s)"
+msgstr ""
+"У полі {{#label}} бракує {{#knownMisses}} та інших обов'язкових значень (ще "
+"{{#unknownMisses}})"
+
+# Label: array.includesRequiredKnowns
+#: array.includesRequiredKnowns
+msgid "{{#label}} does not contain {{#knownMisses}}"
+msgstr "Поле {{#label}} не містить {{#knownMisses}}"
+
+# Label: array.includesRequiredUnknowns
+#: array.includesRequiredUnknowns
+msgid "{{#label}} does not contain {{#unknownMisses}} required value(s)"
+msgstr "Кількість відсутніх обов'язкових значень у полі {{#label}}: {{#unknownMisses}}"
+
+# Label: array.length
+#: array.length
+msgid "{{#label}} must contain {{#limit}} items"
+msgstr "Кількість елементів у полі {{#label}} має дорівнювати {{#limit}}"
+
+# Label: array.max
+#: array.max
+msgid "{{#label}} must contain less than or equal to {{#limit}} items"
+msgstr "Кількість елементів у полі {{#label}} не повинна перевищувати {{#limit}}"
+
+# Label: array.min
+#: array.min
+msgid "{{#label}} must contain at least {{#limit}} items"
+msgstr "Кількість елементів у полі {{#label}} має бути не меншою за {{#limit}}"
+
+# Label: array.orderedLength
+#: array.orderedLength
+msgid "{{#label}} must contain at most {{#limit}} items"
+msgstr "Кількість елементів у полі {{#label}} не повинна перевищувати {{#limit}}"
+
+# Label: array.sort
+#: array.sort
+msgid "{{#label}} must be sorted in {#order} order by {{#by}}"
+msgstr ""
+"Поле {{#label}} має бути відсортоване за {{#by}} у порядку {if(#order == "
+"\"ascending\", \"зростання\", if(#order == \"descending\", \"спадання\", "
+"#order))}"
+
+# Label: array.sort.mismatching
+#: array.sort.mismatching
+msgid "{{#label}} cannot be sorted due to mismatching types"
+msgstr "Поле {{#label}} неможливо відсортувати через невідповідність типів"
+
+# Label: array.sort.unsupported
+#: array.sort.unsupported
+msgid "{{#label}} cannot be sorted due to unsupported type {#type}"
+msgstr "Поле {{#label}} неможливо відсортувати через непідтримуваний тип {#type}"
+
+# Label: array.sparse
+#: array.sparse
+msgid "{{#label}} must not be a sparse array item"
+msgstr "Елемент масиву {{#label}} не може бути undefined"
+
+# Label: array.unique
+#: array.unique
+msgid "{{#label}} contains a duplicate value"
+msgstr "Поле {{#label}} містить повторюване значення"
+
+# Label: boolean.base
+#: boolean.base
+msgid "{{#label}} must be a boolean"
+msgstr "Поле {{#label}} має бути логічним значенням"
+
+# Label: date.base
+#: date.base
+msgid "{{#label}} must be a valid date"
+msgstr "Поле {{#label}} має бути коректною датою"
+
+# Label: date.format
+#: date.format
+msgid "{{#label}} must be in {msg(\"date.format.\" + #format) || #format} format"
+msgstr ""
+"Поле {{#label}} має бути у форматі: {msg(\"date.format.\" + #format) || "
+"#format}"
+
+# Label: date.greater
+#: date.greater
+msgid "{{#label}} must be greater than {{:#limit}}"
+msgstr "Поле {{#label}} має бути датою, пізнішою за {{:#limit}}"
+
+# Label: date.less
+#: date.less
+msgid "{{#label}} must be less than {{:#limit}}"
+msgstr "Поле {{#label}} має бути датою, ранішою за {{:#limit}}"
+
+# Label: date.max
+#: date.max
+msgid "{{#label}} must be less than or equal to {{:#limit}}"
+msgstr "Поле {{#label}} має бути датою, не пізнішою за {{:#limit}}"
+
+# Label: date.min
+#: date.min
+msgid "{{#label}} must be greater than or equal to {{:#limit}}"
+msgstr "Поле {{#label}} має бути датою, не ранішою за {{:#limit}}"
+
+# Label: date.format.iso
+#: date.format.iso
+msgid "ISO 8601 date"
+msgstr "дата ISO 8601"
+
+# Label: date.format.javascript
+#: date.format.javascript
+msgid "timestamp or number of milliseconds"
+msgstr "позначка часу в мілісекундах"
+
+# Label: date.format.unix
+#: date.format.unix
+msgid "timestamp or number of seconds"
+msgstr "позначка часу в секундах"
+
+# Label: object.and
+#: object.and
+msgid ""
+"{{#label}} contains {{#presentWithLabels}} without its required peers "
+"{{#missingWithLabels}}"
+msgstr ""
+"Поле {{#label}} містить {{#presentWithLabels}} без обов'язкових пов'язаних "
+"ключів {{#missingWithLabels}}"
+
+# Label: object.assert
+#: object.assert
+msgid ""
+"{{#label}} is invalid because {if(#subject.key, `\"` + #subject.key + `\" "
+"failed to ` + (#message || \"pass the assertion test\"), #message || \"the "
+"assertion failed\")}"
+msgstr ""
+"Поле {{#label}} недійсне: {if(#subject.key, `перевірка \"` + #subject.key + "
+"`\" не пройдена: ` + (#message || \"умову не виконано\"), #message || "
+"\"умову не виконано\")}"
+
+# Label: object.base
+#: object.base
+msgid "{{#label}} must be of type {{#type}}"
+msgstr "Поле {{#label}} має бути типу {{#type}}"
+
+# Label: object.instance
+#: object.instance
+msgid "{{#label}} must be an instance of {{:#type}}"
+msgstr "Поле {{#label}} має бути екземпляром {{:#type}}"
+
+# Label: object.length
+#: object.length
+msgid "{{#label}} must have {{#limit}} key{if(#limit == 1, \"\", \"s\")}"
+msgstr "Кількість ключів у полі {{#label}} має дорівнювати {{#limit}}"
+
+# Label: object.max
+#: object.max
+msgid ""
+"{{#label}} must have less than or equal to {{#limit}} key{if(#limit == 1, "
+"\"\", \"s\")}"
+msgstr "Кількість ключів у полі {{#label}} не повинна перевищувати {{#limit}}"
+
+# Label: object.min
+#: object.min
+msgid "{{#label}} must have at least {{#limit}} key{if(#limit == 1, \"\", \"s\")}"
+msgstr "Кількість ключів у полі {{#label}} має бути не меншою за {{#limit}}"
+
+# Label: object.missing
+#: object.missing
+msgid "{{#label}} must contain at least one of {{#peersWithLabels}}"
+msgstr "Поле {{#label}} має містити принаймні один із ключів: {{#peersWithLabels}}"
+
+# Label: object.nand
+#: object.nand
+msgid "{{:#mainWithLabel}} must not exist simultaneously with {{#peersWithLabels}}"
+msgstr ""
+"Ключ {{:#mainWithLabel}} не може бути присутнім одночасно з усіма ключами "
+"{{#peersWithLabels}}"
+
+# Label: object.oxor
+#: object.oxor
+msgid ""
+"{{#label}} contains a conflict between optional exclusive peers "
+"{{#peersWithLabels}}"
+msgstr "Поле {{#label}} може містити щонайбільше один із ключів: {{#peersWithLabels}}"
+
+# Label: object.pattern.match
+#: object.pattern.match
+msgid "{{#label}} keys failed to match pattern requirements"
+msgstr "Ключі поля {{#label}} не відповідають вимогам шаблону"
+
+# Label: object.refType
+#: object.refType
+msgid "{{#label}} must be a Joi reference"
+msgstr "Поле {{#label}} має бути посиланням Joi"
+
+# Label: object.regex
+#: object.regex
+msgid "{{#label}} must be a RegExp object"
+msgstr "Поле {{#label}} має бути об'єктом RegExp"
+
+# Label: object.rename.multiple
+#: object.rename.multiple
+msgid ""
+"{{#label}} cannot rename {{:#from}} because multiple renames are disabled "
+"and another key was already renamed to {{:#to}}"
+msgstr ""
+"Поле {{#label}}: неможливо перейменувати ключ {{:#from}}, оскільки множинне "
+"перейменування вимкнено, а інший ключ уже перейменовано на {{:#to}}"
+
+# Label: object.rename.override
+#: object.rename.override
+msgid ""
+"{{#label}} cannot rename {{:#from}} because override is disabled and target "
+"{{:#to}} exists"
+msgstr ""
+"Поле {{#label}}: неможливо перейменувати ключ {{:#from}}, оскільки "
+"перезапис вимкнено, а цільовий ключ {{:#to}} уже існує"
+
+# Label: object.rename.proto
+#: object.rename.proto
+msgid ""
+"{{#label}} cannot rename {{:#from}} because target {{:#to}} is a reserved "
+"key"
+msgstr ""
+"Поле {{#label}}: неможливо перейменувати ключ {{:#from}}, оскільки цільовий "
+"ключ {{:#to}} зарезервовано"
+
+# Label: object.schema
+#: object.schema
+msgid "{{#label}} must be a Joi schema of {{#type}} type"
+msgstr "Поле {{#label}} має бути схемою Joi типу {{#type}}"
+
+# Label: object.with
+#: object.with
+msgid "{{:#mainWithLabel}} missing required peer {{:#peerWithLabel}}"
+msgstr "Ключ {{:#mainWithLabel}} вимагає наявності ключа {{:#peerWithLabel}}"
+
+# Label: object.without
+#: object.without
+msgid "{{:#mainWithLabel}} conflict with forbidden peer {{:#peerWithLabel}}"
+msgstr ""
+"Ключ {{:#mainWithLabel}} не може бути присутнім разом із ключем "
+"{{:#peerWithLabel}}"
+
+# Label: object.xor
+#: object.xor
+msgid "{{#label}} contains a conflict between exclusive peers {{#peersWithLabels}}"
+msgstr "Поле {{#label}} має містити рівно один із ключів: {{#peersWithLabels}}"
+
+# Label: function.arity
+#: function.arity
+msgid "{{#label}} must have an arity of {{#n}}"
+msgstr "Кількість параметрів функції {{#label}} має дорівнювати {{#n}}"
+
+# Label: function.class
+#: function.class
+msgid "{{#label}} must be a class"
+msgstr "Поле {{#label}} має бути класом"
+
+# Label: function.maxArity
+#: function.maxArity
+msgid "{{#label}} must have an arity lesser or equal to {{#n}}"
+msgstr "Кількість параметрів функції {{#label}} не повинна перевищувати {{#n}}"
+
+# Label: function.minArity
+#: function.minArity
+msgid "{{#label}} must have an arity greater or equal to {{#n}}"
+msgstr "Кількість параметрів функції {{#label}} має бути не меншою за {{#n}}"
+
+# Label: link.depth
+#: link.depth
+msgid "{{#label}} exceeds maximum recursion depth supported by the runtime"
+msgstr ""
+"Під час перевірки поля {{#label}} перевищено максимальну глибину рекурсії, "
+"яку підтримує середовище виконання"
+
+# Label: link.maxRecursion
+#: link.maxRecursion
+msgid "{{#label}} exceeds maximum recursion depth of {{#limit}}"
+msgstr "Під час перевірки поля {{#label}} перевищено максимальну глибину рекурсії ({{#limit}})"
+
+# Label: number.base
+#: number.base
+msgid "{{#label}} must be a number"
+msgstr "Поле {{#label}} має бути числом"
+
+# Label: number.greater
+#: number.greater
+msgid "{{#label}} must be greater than {{#limit}}"
+msgstr "Поле {{#label}} має бути більшим за {{#limit}}"
+
+# Label: number.infinity
+#: number.infinity
+msgid "{{#label}} cannot be infinity"
+msgstr "Поле {{#label}} не може бути нескінченністю"
+
+# Label: number.integer
+#: number.integer
+msgid "{{#label}} must be an integer"
+msgstr "Поле {{#label}} має бути цілим числом"
+
+# Label: number.less
+#: number.less
+msgid "{{#label}} must be less than {{#limit}}"
+msgstr "Поле {{#label}} має бути меншим за {{#limit}}"
+
+# Label: number.max
+#: number.max
+msgid "{{#label}} must be less than or equal to {{#limit}}"
+msgstr "Поле {{#label}} має бути не більшим за {{#limit}}"
+
+# Label: number.min
+#: number.min
+msgid "{{#label}} must be greater than or equal to {{#limit}}"
+msgstr "Поле {{#label}} має бути не меншим за {{#limit}}"
+
+# Label: number.multiple
+#: number.multiple
+msgid "{{#label}} must be a multiple of {{#multiple}}"
+msgstr "Поле {{#label}} має бути кратним {{#multiple}}"
+
+# Label: number.negative
+#: number.negative
+msgid "{{#label}} must be a negative number"
+msgstr "Поле {{#label}} має бути від'ємним числом"
+
+# Label: number.port
+#: number.port
+msgid "{{#label}} must be a valid port"
+msgstr "Поле {{#label}} має бути коректним номером порту"
+
+# Label: number.positive
+#: number.positive
+msgid "{{#label}} must be a positive number"
+msgstr "Поле {{#label}} має бути додатним числом"
+
+# Label: number.precision
+#: number.precision
+msgid "{{#label}} must have no more than {{#limit}} decimal places"
+msgstr ""
+"Кількість знаків після коми в полі {{#label}} не повинна перевищувати "
+"{{#limit}}"
+
+# Label: number.unsafe
+#: number.unsafe
+msgid "{{#label}} must be a safe number"
+msgstr "Поле {{#label}} має бути числом, яке можна безпечно представити в JavaScript"
+
+# Label: string.alphanum
+#: string.alphanum
+msgid "{{#label}} must only contain alpha-numeric characters"
+msgstr "Поле {{#label}} має містити лише латинські літери (a-z, A-Z) та цифри (0-9)"
+
+# Label: string.base
+#: string.base
+msgid "{{#label}} must be a string"
+msgstr "Поле {{#label}} має бути рядком"
+
+# Label: string.base64
+#: string.base64
+msgid "{{#label}} must be a valid base64 string"
+msgstr "Поле {{#label}} має бути коректним рядком Base64"
+
+# Label: string.creditCard
+#: string.creditCard
+msgid "{{#label}} must be a credit card"
+msgstr "Поле {{#label}} має бути коректним номером кредитної картки"
+
+# Label: string.dataUri
+#: string.dataUri
+msgid "{{#label}} must be a valid dataUri string"
+msgstr "Поле {{#label}} має бути коректним URI даних (data URI)"
+
+# Label: string.domain
+#: string.domain
+msgid "{{#label}} must contain a valid domain name"
+msgstr "Поле {{#label}} має містити коректне доменне ім'я"
+
+# Label: string.email
+#: string.email
+msgid "{{#label}} must be a valid email"
+msgstr "Поле {{#label}} має бути коректною адресою електронної пошти"
+
+# Label: string.empty
+#: string.empty
+msgid "{{#label}} is not allowed to be empty"
+msgstr "Поле {{#label}} не може бути порожнім"
+
+# Label: string.guid
+#: string.guid
+msgid "{{#label}} must be a valid GUID"
+msgstr "Поле {{#label}} має бути коректним GUID"
+
+# Label: string.hex
+#: string.hex
+msgid "{{#label}} must only contain hexadecimal characters"
+msgstr "Поле {{#label}} має містити лише шістнадцяткові символи"
+
+# Label: string.hexAlign
+#: string.hexAlign
+msgid "{{#label}} hex decoded representation must be byte aligned"
+msgstr ""
+"Поле {{#label}} має містити парну кількість шістнадцяткових символів, щоб "
+"декодоване значення складалося з цілих байтів"
+
+# Label: string.hostname
+#: string.hostname
+msgid "{{#label}} must be a valid hostname"
+msgstr "Поле {{#label}} має бути коректним ім'ям хоста"
+
+# Label: string.ip
+#: string.ip
+msgid "{{#label}} must be a valid ip address with a {{#cidr}} CIDR"
+msgstr ""
+"Поле {{#label}} має бути коректною IP-адресою (CIDR: {{if(#cidr == "
+"\"required\", \"обов'язковий\", if(#cidr == \"optional\", "
+"\"необов'язковий\", if(#cidr == \"forbidden\", \"заборонений\", #cidr)))}})"
+
+# Label: string.ipVersion
+#: string.ipVersion
+msgid ""
+"{{#label}} must be a valid ip address of one of the following versions "
+"{{#version}} with a {{#cidr}} CIDR"
+msgstr ""
+"Поле {{#label}} має бути коректною IP-адресою однієї з таких версій: "
+"{{#version}} (CIDR: {{if(#cidr == \"required\", \"обов'язковий\", if(#cidr "
+"== \"optional\", \"необов'язковий\", if(#cidr == \"forbidden\", "
+"\"заборонений\", #cidr)))}})"
+
+# Label: string.isoDate
+#: string.isoDate
+msgid "{{#label}} must be in iso format"
+msgstr "Поле {{#label}} має бути у форматі ISO 8601"
+
+# Label: string.isoDuration
+#: string.isoDuration
+msgid "{{#label}} must be a valid ISO 8601 duration"
+msgstr "Поле {{#label}} має бути коректною тривалістю у форматі ISO 8601"
+
+# Label: string.length
+#: string.length
+msgid "{{#label}} length must be {{#limit}} characters long"
+msgstr "Кількість символів у полі {{#label}} має дорівнювати {{#limit}}"
+
+# Label: string.lowercase
+#: string.lowercase
+msgid "{{#label}} must only contain lowercase characters"
+msgstr "Усі літери в полі {{#label}} мають бути малими"
+
+# Label: string.max
+#: string.max
+msgid "{{#label}} length must be less than or equal to {{#limit}} characters long"
+msgstr "Кількість символів у полі {{#label}} не повинна перевищувати {{#limit}}"
+
+# Label: string.min
+#: string.min
+msgid "{{#label}} length must be at least {{#limit}} characters long"
+msgstr "Кількість символів у полі {{#label}} має бути не меншою за {{#limit}}"
+
+# Label: string.normalize
+#: string.normalize
+msgid "{{#label}} must be unicode normalized in the {{#form}} form"
+msgstr "Поле {{#label}} має бути нормалізоване у формі Unicode {{#form}}"
+
+# Label: string.token
+#: string.token
+msgid "{{#label}} must only contain alpha-numeric and underscore characters"
+msgstr "Поле {{#label}} має містити лише латинські літери (a-z, A-Z), цифри (0-9) та символи підкреслення (_)"
+
+# Label: string.pattern.base
+#: string.pattern.base
+msgid "{{#label}} with value {:[.]} fails to match the required pattern: {{#regex}}"
+msgstr ""
+"Значення {:[.]} поля {{#label}} не відповідає обов'язковому шаблону: "
+"{{#regex}}"
+
+# Label: string.pattern.name
+#: string.pattern.name
+msgid "{{#label}} with value {:[.]} fails to match the {{#name}} pattern"
+msgstr "Значення {:[.]} поля {{#label}} не відповідає шаблону {{#name}}"
+
+# Label: string.pattern.invert.base
+#: string.pattern.invert.base
+msgid "{{#label}} with value {:[.]} matches the inverted pattern: {{#regex}}"
+msgstr "Значення {:[.]} поля {{#label}} відповідає забороненому шаблону: {{#regex}}"
+
+# Label: string.pattern.invert.name
+#: string.pattern.invert.name
+msgid "{{#label}} with value {:[.]} matches the inverted {{#name}} pattern"
+msgstr "Значення {:[.]} поля {{#label}} відповідає забороненому шаблону {{#name}}"
+
+# Label: string.trim
+#: string.trim
+msgid "{{#label}} must not have leading or trailing whitespace"
+msgstr "Поле {{#label}} не повинно містити пробільних символів на початку або в кінці"
+
+# Label: string.uri
+#: string.uri
+msgid "{{#label}} must be a valid uri"
+msgstr "Поле {{#label}} має бути коректним URI"
+
+# Label: string.uriCustomScheme
+#: string.uriCustomScheme
+msgid ""
+"{{#label}} must be a valid uri with a scheme matching the {{#scheme}} "
+"pattern"
+msgstr ""
+"Поле {{#label}} має бути коректним URI зі схемою, що відповідає шаблону "
+"{{#scheme}}"
+
+# Label: string.uriRelativeOnly
+#: string.uriRelativeOnly
+msgid "{{#label}} must be a valid relative uri"
+msgstr "Поле {{#label}} має бути коректним відносним URI"
+
+# Label: string.uppercase
+#: string.uppercase
+msgid "{{#label}} must only contain uppercase characters"
+msgstr "Усі літери в полі {{#label}} мають бути великими"
+
+# Label: symbol.base
+#: symbol.base
+msgid "{{#label}} must be a symbol"
+msgstr "Поле {{#label}} має бути значенням типу Symbol"
+
+# Label: symbol.map
+#: symbol.map
+msgid "{{#label}} must be one of {{#map}}"
+msgstr "Поле {{#label}} має бути одним із таких значень: {{#map}}"
+
+# Label: binary.base
+#: binary.base
+msgid "{{#label}} must be a buffer or a string"
+msgstr "Поле {{#label}} має бути буфером або рядком"
+
+# Label: binary.length
+#: binary.length
+msgid "{{#label}} must be {{#limit}} bytes"
+msgstr "Розмір поля {{#label}} у байтах має дорівнювати {{#limit}}"
+
+# Label: binary.max
+#: binary.max
+msgid "{{#label}} must be less than or equal to {{#limit}} bytes"
+msgstr "Розмір поля {{#label}} у байтах не повинен перевищувати {{#limit}}"
+
+# Label: binary.min
+#: binary.min
+msgid "{{#label}} must be at least {{#limit}} bytes"
+msgstr "Розмір поля {{#label}} у байтах має бути не меншим за {{#limit}}"

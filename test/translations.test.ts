@@ -108,6 +108,10 @@ const failures: { code: string; schema: joi.Schema; value: unknown; labels: stri
     { code: 'string.base', schema: joi.object({ subject: joi.string() }), value: { subject: 1 }, labels: ['subject'] },
     { code: 'string.max', schema: joi.object({ name: joi.string().max(3) }), value: { name: 'abcd' }, labels: ['name'] },
     { code: 'number.min', schema: joi.object({ port: joi.number().min(10) }), value: { port: 1 }, labels: ['port'] },
+    // counts, which some catalogs inflect with if() and others phrase so no plural is needed
+    { code: 'array.min', schema: joi.object({ items: joi.array().min(2) }), value: { items: [] }, labels: ['items', '2'] },
+    { code: 'object.max', schema: joi.object({ meta: joi.object().max(1) }), value: { meta: { a: 1, b: 2 } }, labels: ['meta', '1'] },
+    { code: 'binary.max', schema: joi.object({ data: joi.binary().max(1) }), value: { data: Buffer.from('ab') }, labels: ['data', '1'] },
     { code: 'any.only', schema: joi.object({ mode: joi.valid('a') }), value: { mode: 'b' }, labels: ['mode'] },
     { code: 'any.only', schema: joi.object({ state: joi.valid('a', 'b') }), value: { state: 'c' }, labels: ['state'] },
     {
