@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.6.0](https://github.com/postalsys/joi-messages/compare/v1.5.0...v1.6.0) (2026-12-21)
+
+
+### Features
+
+* add Ukrainian and Russian translations ([6fcd0a9](https://github.com/postalsys/joi-messages/commit/6fcd0a95041616e8a901dc825ce79d3e92c5e0f7))
+
 ## [1.5.0](https://github.com/postalsys/joi-messages/compare/v1.4.1...v1.5.0) (2026-12-10)
 
 
