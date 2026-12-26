@@ -46,9 +46,9 @@ EmailEngine (`../emailengine`) is the consumer: `lib/translations.js` does `requ
 
 ## Platform constraints
 
-EmailEngine ships as a standalone binary built with `@yao-pkg/pkg`. That binary snapshots a CommonJS module graph and cannot load ES modules, and EmailEngine supports Node 20 and later. Two rules follow:
+EmailEngine ships as a standalone binary built with `@yao-pkg/pkg`. That binary snapshots a CommonJS module graph and cannot load ES modules. EmailEngine itself needs Node 22.19, this package keeps a lower minimum of its own. Two rules:
 
-- **Node.js 20 is the minimum.** Runtime code, tests and tooling must work on Node 20, 22 and 24 (`engines.node` is `>=20.0.0`; CI runs all three).
+- **Node.js 20 is the minimum.** Runtime code, tests and tooling must work on Node 20, 22, 24 and later (`engines.node` is `>=20.0.0`; CI runs 20, 22, 24 and latest).
 - **Everything that reaches runtime must be genuinely CommonJS.** The CommonJS build holds the real code, and `require()` of this package and of every runtime dependency must work with `--no-experimental-require-module`: Node 22+ (and 20.19) load ESM through `require()` by default, which would hide an ESM-only dependency until the pkg binary fails. A CJS wrapper around a dynamic `import()` does not count. Never add or upgrade to an ESM-only dependency; pin the last CommonJS major in `.ncurc.cjs` (`reject` or `target`) with a comment giving the reason. `gettext-parser` (a devDependency, used only by the build) is rejected there because 8.x is ESM-only and the generated messages are pinned against the 7.x output; stay on 7.x.
 
 Check with `npm run test:cjs`, which runs `test/package/cjs-smoke.cjs` under `NODE_OPTIONS=--no-experimental-require-module`. CI runs it on Node 22.x, 24.x and latest, the versions where require(esm) is on by default.
